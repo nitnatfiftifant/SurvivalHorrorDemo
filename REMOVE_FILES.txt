@@ -1,7 +1,0 @@
-Удалить из проекта следующие устаревшие файлы (они ссылаются на отсутствующий тип Item, старый Global/HUD и удалённые ресурсы предметов):
-
-objects/Interactives/PickableItem.gd
-objects/Interactives/PickableItem/med_kit.tscn
-objects/Interactives/PickableItem/pistol.tscn
-
-Они не используются в текущем levels/test_level/test_level.tscn.
