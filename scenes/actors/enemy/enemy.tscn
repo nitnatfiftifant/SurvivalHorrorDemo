@@ -1,23 +1,12 @@
-[gd_scene load_steps=15 format=3 uid="uid://by1hwpyk2j352"]
+[gd_scene format=3 uid="uid://by1hwpyk2j352"]
 
-[ext_resource type="Script" uid="uid://b4h86pthisex7" path="res://Entities/Enemy/enemy.gd" id="1_egd74"]
-[ext_resource type="Script" uid="uid://dfdmt8y8sjaia" path="res://Entities/Managers/HealthManager.gd" id="2_xugip"]
-[ext_resource type="Script" uid="uid://dyv0i5wk45mwq" path="res://Entities/Enemy/hit_box.gd" id="3_6b1qy"]
-[ext_resource type="Material" uid="uid://cmol1kelnpgsj" path="res://Assets/Materials/Prototype/red.tres" id="3_l2yo7"]
-
-[sub_resource type="CapsuleMesh" id="CapsuleMesh_xugip"]
-radius = 0.2
-height = 1.8
-
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_6b1qy"]
-albedo_color = Color(0.6395561, 0.20723197, 0.27189925, 1)
-
-[sub_resource type="BoxMesh" id="BoxMesh_uvcgk"]
-material = SubResource("StandardMaterial3D_6b1qy")
-size = Vector3(0.49, 0.195, 0.48)
+[ext_resource type="Script" uid="uid://b4h86pthisex7" path="res://scenes/actors/enemy/enemy.gd" id="1_egd74"]
+[ext_resource type="Script" uid="uid://dfdmt8y8sjaia" path="res://components/health_component/health_component.gd" id="2_xugip"]
+[ext_resource type="Script" uid="uid://dyv0i5wk45mwq" path="res://scenes/actors/enemy/hit_box.gd" id="3_6b1qy"]
+[ext_resource type="PackedScene" uid="uid://dh6hu4i2u4eb7" path="res://assets/characters/enemies/yeti/Yeti.fbx" id="4_8cydd"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_l2yo7"]
-radius = 0.2
+radius = 0.7553711
 height = 1.8
 
 [sub_resource type="GDScript" id="GDScript_xugip"]
@@ -29,73 +18,25 @@ func _process(delta: float) -> void:
 	text = str(parent.health_manager.hp)
 "
 
-[sub_resource type="BoxMesh" id="BoxMesh_6b1qy"]
-size = Vector3(1, 1, 1.4)
-
 [sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_6b1qy"]
 data = PackedVector3Array(-0.5, 0.5, 0.7, 0.5, 0.5, 0.7, -0.5, -0.5, 0.7, 0.5, 0.5, 0.7, 0.5, -0.5, 0.7, -0.5, -0.5, 0.7, 0.5, 0.5, -0.7, -0.5, 0.5, -0.7, 0.5, -0.5, -0.7, -0.5, 0.5, -0.7, -0.5, -0.5, -0.7, 0.5, -0.5, -0.7, 0.5, 0.5, 0.7, 0.5, 0.5, -0.7, 0.5, -0.5, 0.7, 0.5, 0.5, -0.7, 0.5, -0.5, -0.7, 0.5, -0.5, 0.7, -0.5, 0.5, -0.7, -0.5, 0.5, 0.7, -0.5, -0.5, -0.7, -0.5, 0.5, 0.7, -0.5, -0.5, 0.7, -0.5, -0.5, -0.7, 0.5, 0.5, 0.7, -0.5, 0.5, 0.7, 0.5, 0.5, -0.7, -0.5, 0.5, 0.7, -0.5, 0.5, -0.7, 0.5, 0.5, -0.7, -0.5, -0.5, 0.7, 0.5, -0.5, 0.7, -0.5, -0.5, -0.7, 0.5, -0.5, 0.7, 0.5, -0.5, -0.7, -0.5, -0.5, -0.7)
 
-[sub_resource type="Animation" id="Animation_6b1qy"]
-resource_name = "Attack"
-length = 0.3
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("DetectPlayerHitBox/MeshInstance3D:visible")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0, 0.3),
-"transitions": PackedFloat32Array(1, 1),
-"update": 1,
-"values": [false, true]
-}
-
-[sub_resource type="Animation" id="Animation_uvcgk"]
-length = 0.001
-tracks/0/type = "value"
-tracks/0/imported = false
-tracks/0/enabled = true
-tracks/0/path = NodePath("DetectPlayerHitBox/MeshInstance3D:visible")
-tracks/0/interp = 1
-tracks/0/loop_wrap = true
-tracks/0/keys = {
-"times": PackedFloat32Array(0),
-"transitions": PackedFloat32Array(1),
-"update": 1,
-"values": [true]
-}
-
-[sub_resource type="AnimationLibrary" id="AnimationLibrary_uvcgk"]
-_data = {
-&"Attack": SubResource("Animation_6b1qy"),
-&"RESET": SubResource("Animation_uvcgk")
-}
-
-[node name="Enemy" type="CharacterBody3D" node_paths=PackedStringArray("health_manager")]
+[node name="Enemy" type="CharacterBody3D" unique_id=882167675 node_paths=PackedStringArray("model", "anim")]
 collision_layer = 4
 collision_mask = 7
 script = ExtResource("1_egd74")
-health_manager = NodePath("HealthManager")
-metadata/_custom_type_script = "uid://ja6ovukcj3ti"
+model = NodePath("Yeti")
+anim = NodePath("Yeti/AnimationPlayer")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
-mesh = SubResource("CapsuleMesh_xugip")
-
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.3959293, -0.21834253)
-mesh = SubResource("BoxMesh_uvcgk")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=353985227]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
 shape = SubResource("CapsuleShape3D_l2yo7")
 
-[node name="HealthManager" type="Node" parent="."]
+[node name="HealthComponent" type="Node" parent="." unique_id=16100553]
 script = ExtResource("2_xugip")
 metadata/_custom_type_script = "uid://dfdmt8y8sjaia"
 
-[node name="Label3D" type="Label3D" parent="."]
+[node name="Label3D" type="Label3D" parent="." unique_id=1913379002]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.8000001, 0)
 billboard = 1
 no_depth_test = true
@@ -103,35 +44,50 @@ text = "100"
 font_size = 87
 script = SubResource("GDScript_xugip")
 
-[node name="DetectPlayerHitBox" type="Area3D" parent="."]
+[node name="DetectPlayerHitBox" type="Area3D" parent="." unique_id=571086836]
 collision_layer = 0
 collision_mask = 2
 script = ExtResource("3_6b1qy")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="DetectPlayerHitBox"]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.7)
-material_override = ExtResource("3_l2yo7")
-mesh = SubResource("BoxMesh_6b1qy")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectPlayerHitBox"]
+[node name="CollisionShape3D" type="CollisionShape3D" parent="DetectPlayerHitBox" unique_id=1565292699]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -0.7)
 shape = SubResource("ConcavePolygonShape3D_6b1qy")
 
-[node name="AnimationPlayer" type="AnimationPlayer" parent="."]
-libraries = {
-&"": SubResource("AnimationLibrary_uvcgk")
-}
-
-[node name="VisionRaycast" type="RayCast3D" parent="."]
+[node name="VisionRaycast" type="RayCast3D" parent="." unique_id=1424508688]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1, 0)
 
-[node name="NavigationAgent3D" type="NavigationAgent3D" parent="."]
+[node name="NavigationAgent3D" type="NavigationAgent3D" parent="." unique_id=1491790655]
 path_desired_distance = 0.5
 avoidance_enabled = true
 height = 1.8
 radius = 1.0
 debug_enabled = true
 
+[node name="Yeti" parent="." unique_id=1811710689 instance=ExtResource("4_8cydd")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 0, 0, 0.60071754)
+
+[node name="Skeleton3D" parent="Yeti/Armature" parent_id_path=PackedInt32Array(1811710689, 364056555) index="0" unique_id=224791677]
+bones/0/position = Vector3(2.5577965e-19, -0.0010190144, 0.01415193)
+bones/0/rotation = Quaternion(0.6080368, -2.9103834e-11, 2.9103834e-11, 0.79390895)
+bones/1/rotation = Quaternion(0.26092878, -1.1507967e-07, -3.1105124e-08, 0.9653581)
+bones/2/rotation = Quaternion(0.70613, -1.6882042e-07, -3.3670952e-07, 0.7080822)
+bones/4/position = Vector3(0.0050425874, 0.0023522363, 0.00039054253)
+bones/4/rotation = Quaternion(-0.044812277, 0.39263633, 0.8789704, -0.2669075)
+bones/5/rotation = Quaternion(0.148091, 0.025089066, -0.2835541, 0.94712025)
+bones/7/position = Vector3(-0.0050425874, 0.0023522363, 0.0003905449)
+bones/7/rotation = Quaternion(0.122562945, 0.26593018, 0.94653887, 0.13536514)
+bones/8/rotation = Quaternion(0.045664087, -0.015586112, 0.10055431, 0.99376094)
+bones/10/position = Vector3(0.0031700889, 0.0009840769, 0.00022167758)
+bones/10/rotation = Quaternion(-0.056272037, 0.055520624, 0.9877799, -0.13431989)
+bones/11/rotation = Quaternion(-0.38171864, -0.028985916, -0.15753148, 0.91029364)
+bones/12/rotation = Quaternion(0.8137011, 0.015631272, -0.012253881, 0.5809442)
+bones/14/position = Vector3(-0.0031700889, 0.0009840769, 0.00022167758)
+bones/14/rotation = Quaternion(0.056272037, 0.055520624, 0.9877799, 0.13431989)
+bones/15/rotation = Quaternion(-0.38171864, 0.028985916, 0.15753148, 0.91029364)
+bones/16/rotation = Quaternion(0.8137011, -0.015631272, 0.012253881, 0.5809442)
+
 [connection signal="body_entered" from="DetectPlayerHitBox" to="DetectPlayerHitBox" method="_on_body_entered"]
 [connection signal="body_exited" from="DetectPlayerHitBox" to="DetectPlayerHitBox" method="_on_body_exited"]
 [connection signal="velocity_computed" from="NavigationAgent3D" to="." method="_on_navigation_agent_3d_velocity_computed"]
+
+[editable path="Yeti"]

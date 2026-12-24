@@ -1,4 +1,4 @@
-class_name HealthManager extends Manager
+class_name HealthComponent extends Component
 """
 Менеджер по обработке полученного урона
 """

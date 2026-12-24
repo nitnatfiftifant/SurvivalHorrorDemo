@@ -1,4 +1,13 @@
-class_name Enemy extends Entiti
+class_name Enemy extends CharacterBody3D
+
+signal is_dead
+
+@export var model:Node3D
+@export var anim:AnimationPlayer
+@onready var detect_player_hit_box: HitBox = $DetectPlayerHitBox
+
+@onready var vision_raycast: RayCast3D = $VisionRaycast
+@onready var nav_agent: NavigationAgent3D = $NavigationAgent3D
 
 @export var speed:float = 1.5
 @export var turn_speed:float = 1.5
@@ -10,15 +19,12 @@ var vision_angle:=90
 
 var is_can_move:=true : set = return_is_can_move
 
-@onready var vision_raycast: RayCast3D = $VisionRaycast
-@onready var nav_agent: NavigationAgent3D = $NavigationAgent3D
-
 var timer_reset:Timer
 
-signal is_dead
 
 func _ready() -> void:
-	health_manager.zero_hp.connect(dead)
+	detect_player_hit_box.is_detect.connect(anim_attack)
+	
 	timer_reset = Timer.new()
 	timer_reset.wait_time = 5
 	timer_reset.autostart = false
@@ -40,7 +46,18 @@ func _physics_process(delta: float) -> void:
 		velocity += get_gravity() * delta
 	
 	if is_can_move:
+		anim.play("Armature|Walk")
 		move_and_slide()
+
+func anim_attack():
+	var rand_select = randi_range(0, 2)
+	match rand_select:
+		0:
+			anim.play("Armature|Attack")
+		1:
+			anim.play("Armature|Attack2")
+		2:
+			anim.play("Armature|Attack3")
 
 func return_is_can_move(value):
 	is_can_move = value
@@ -49,7 +66,7 @@ func return_is_can_move(value):
 		#is_can_move = true
 
 func get_turn_input_to_player() -> float:
-	var to_player = (global_position - Global.player.global_position).normalized()
+	var to_player = (global_position - GameState.player.global_position).normalized()
 	to_player.y = 0 # игнорируем высоту
 	
 	var forward = -transform.basis.z
@@ -66,8 +83,8 @@ func get_turn_input_to_player() -> float:
 	return sign(angle)
 
 func check_visible_player():
-	var direction_to_player = (Global.player.global_position - global_position).normalized()
-	var distance_to_player = global_position.distance_to(Global.player.global_position)
+	var direction_to_player = (GameState.player.global_position - global_position).normalized()
+	var distance_to_player = global_position.distance_to(GameState.player.global_position)
 	var local_direction = vision_raycast.to_local(global_position + direction_to_player * distance_to_player) - vision_raycast.to_local(global_position)
 	var forward_direction = -transform.basis.z
 	vision_raycast.target_position = local_direction
@@ -92,11 +109,11 @@ func _on_navigation_agent_3d_velocity_computed(safe_velocity: Vector3) -> void:
 	velocity.lerp(velocity, 0.2)
 
 func chase():
-	set_target(Global.player.global_position)
+	set_target(GameState.player.global_position)
 	var next_path_position: Vector3 = nav_agent.get_next_path_position()
 	var direction: Vector3 = (next_path_position - global_position)
 	
-	var direction_to_player = (Global.player.global_position - global_position).normalized()
+	var direction_to_player = (GameState.player.global_position - global_position).normalized()
 	var forward_direction = -transform.basis.z
 	
 	if direction.length() > 0.05:

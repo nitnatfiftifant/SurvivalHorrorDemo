@@ -1,6 +1,6 @@
 [gd_resource type="Theme" format=3 uid="uid://csfvsm7y06dpv"]
 
-[ext_resource type="FontFile" uid="uid://c0c2lgx7ern5x" path="res://Assets/Fonts/Altima/Altima.ttf" id="1_xcxgj"]
+[ext_resource type="FontFile" uid="uid://c0c2lgx7ern5x" path="res://assets/fonts/Altima/Altima.ttf" id="1_a4v3x"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_xcxgj"]
 bg_color = Color(0, 0, 0, 0.4862745)
@@ -9,7 +9,7 @@ bg_color = Color(0, 0, 0, 0.4862745)
 bg_color = Color(0.51794684, 0, 0.069436796, 1)
 
 [resource]
-default_font = ExtResource("1_xcxgj")
+default_font = ExtResource("1_a4v3x")
 default_font_size = 25
 Panel/styles/panel = SubResource("StyleBoxFlat_xcxgj")
 PanelContainer/styles/panel = SubResource("StyleBoxFlat_8dt5f")

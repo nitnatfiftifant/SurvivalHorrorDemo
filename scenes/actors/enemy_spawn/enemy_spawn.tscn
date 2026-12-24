@@ -1,8 +1,11 @@
-[gd_scene load_steps=6 format=3 uid="uid://2ppy7sbl0lcw"]
+[gd_scene format=3 uid="uid://2ppy7sbl0lcw"]
 
-[ext_resource type="Script" uid="uid://dsh2vsaymojdw" path="res://Entities/Enemy/enemy_spawn.gd" id="1_3k1i3"]
-[ext_resource type="PackedScene" uid="uid://by1hwpyk2j352" path="res://Entities/Enemy/enemy.tscn" id="2_r8ohv"]
-[ext_resource type="Material" uid="uid://bj838ya0e0wtl" path="res://Assets/Materials/Prototype/green.tres" id="3_02id3"]
+[ext_resource type="Script" uid="uid://dsh2vsaymojdw" path="res://scenes/actors/enemy_spawn/enemy_spawn.gd" id="1_3k1i3"]
+[ext_resource type="PackedScene" uid="uid://by1hwpyk2j352" path="res://scenes/actors/enemy/enemy.tscn" id="2_r8ohv"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_y8gvj"]
+shading_mode = 0
+albedo_color = Color(1, 0.13333334, 0.22745098, 1)
 
 [sub_resource type="PlaneMesh" id="PlaneMesh_qkyoo"]
 size = Vector2(0.2, 1)
@@ -10,16 +13,16 @@ size = Vector2(0.2, 1)
 [sub_resource type="BoxMesh" id="BoxMesh_02id3"]
 size = Vector3(0.4, 1, 0.4)
 
-[node name="EnemySpawn" type="Node3D"]
+[node name="EnemySpawn" type="Node3D" unique_id=111063815]
 script = ExtResource("1_3k1i3")
 scene_enemy = ExtResource("2_r8ohv")
 
-[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=121824933]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.1, -0.5)
-material_override = ExtResource("3_02id3")
+material_override = SubResource("StandardMaterial3D_y8gvj")
 mesh = SubResource("PlaneMesh_qkyoo")
 
-[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="." unique_id=2047201246]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
-material_override = ExtResource("3_02id3")
+material_override = SubResource("StandardMaterial3D_y8gvj")
 mesh = SubResource("BoxMesh_02id3")

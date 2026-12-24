@@ -13,4 +13,4 @@ var spawns:Array[EnemySpawn]
 func _process(delta: float) -> void:
 	if current and is_move:
 		if get_parent() as PivotCamera:
-			get_parent().global_position = Global.player.global_position
+			get_parent().global_position = GameState.player.global_position

@@ -39,7 +39,7 @@ func change_room(door_in_other_room):
 	var other_room :Room= door_in_other_room.get_parent()
 	self.player_is_room = false
 	other_room.player_is_room = true
-	Global.player.global_transform = door_in_other_room.exit_point.global_transform
+	GameState.player.global_transform = door_in_other_room.exit_point.global_transform
 
 func active(value):
 	player_is_room = value

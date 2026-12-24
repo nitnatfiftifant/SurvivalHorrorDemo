@@ -12,7 +12,7 @@ func spawn_enemy():
 			enemy = scene_enemy.instantiate()
 			enemy.global_transform = self.global_transform
 			enemy.is_dead.connect(deactive_spawn)
-			Global.level.add_child(enemy)
+			GameState.level.add_child(enemy)
 		else:
 			print("Враг в этом спавне уже умирал")
 	else:

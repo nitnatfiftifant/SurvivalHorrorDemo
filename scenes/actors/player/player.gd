@@ -2,14 +2,8 @@ class_name Player extends CharacterBody3D
 
 # Узлы функционала
 @onready var ray_interactive:RayCast3D = $InteractiveRay
-@onready var weapon_raycast: RayCast3D = $Girl/WeaponRaycast
+@onready var weapon_raycast: RayCast3D = $WeaponRaycast
 @onready var anim:AnimationPlayer = $Girl/AnimationPlayer
-
-# Менеджеры
-@onready var inventory_storage:InvetoryStorage = $InventoryStorage
-@onready var characterics_parameters: CharactericsParameters = $CharactericsParameters
-
-@onready var hud: HUD = %HUD
 
 # Переменные передвижения
 var can_move:bool=true
@@ -18,7 +12,7 @@ var turn_speed: float = 2.0
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 
 func _ready() -> void:
-	Global.player = self
+	GameState.player = self
 
 func _physics_process(delta):
 	if can_move:
