@@ -24,6 +24,10 @@ GameState="*uid://ck12fohnx3i2"
 window/stretch/mode="canvas_items"
 window/stretch/aspect="expand"
 
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/door_debugger/plugin.cfg")
+
 [gui]
 
 common/auto_focus_strategy=1

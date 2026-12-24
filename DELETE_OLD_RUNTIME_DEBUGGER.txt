@@ -1,0 +1,5 @@
+После установки патча удали из проекта:
+- components/door_debugger.gd
+- components/door_debugger.gd.uid
+
+Эти файлы относятся к старому runtime-панельному отладчику и больше не используются.
