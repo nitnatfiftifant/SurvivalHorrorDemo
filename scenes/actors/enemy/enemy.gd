@@ -12,6 +12,9 @@ signal is_dead
 @export var speed:float = 1.5
 @export var turn_speed:float = 1.5
 
+@onready var health_component: HealthComponent = $HealthComponent
+
+
 var visible_player:=false
 var is_can_patrol:=false
 

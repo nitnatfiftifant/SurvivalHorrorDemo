@@ -7,7 +7,7 @@ class_name Player extends CharacterBody3D
 
 # Переменные передвижения
 var can_move:bool=true
-var speed: float = 0.0
+var speed: float = 5.0
 var turn_speed: float = 2.0
 var gravity: float = ProjectSettings.get_setting("physics/3d/default_gravity")
 
@@ -25,14 +25,14 @@ func _physics_process(delta):
 		var turn_input = Input.get_axis("move_left", "move_right")
 		
 		if turn_input == 0:
-			if Input.is_action_pressed("Sprint"):
+			if Input.is_action_pressed("sprint"):
 				velocity += -transform.basis.z * move_input * speed * 1.5
 			else:
 				velocity += -transform.basis.z * move_input * speed
 			velocity.y = vy - gravity * delta
 
 		if move_input or turn_input:
-			if Input.is_action_pressed("Sprint") and turn_input == 0:
+			if Input.is_action_pressed("sprint") and turn_input == 0:
 				anim.play("Armature|Run")
 			else:
 				anim.play("Armature|Walk")

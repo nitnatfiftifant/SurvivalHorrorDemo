@@ -13,7 +13,7 @@ signal transition_in_other_room
 
 func _process(delta: float) -> void:
 	if target:
-		if Input.is_action_just_pressed("interact"):
+		if Input.is_action_just_pressed("interactive"):
 			emit_signal("transition_in_other_room", connect_door)
 
 func _on_body_entered(body: Node3D) -> void:
