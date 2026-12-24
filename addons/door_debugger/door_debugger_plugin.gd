@@ -115,10 +115,25 @@ func _build_scene_tab(tabs: TabContainer) -> void:
 	_scene_tree.set_column_title(2, "Дверь")
 	_scene_tree.set_column_title(3, "ID")
 	_scene_tree.set_column_title(4, "Переход")
-	#_scene_tree.set_column_custom_minimum_width(0, 100)
-	#_scene_tree.set_column_custom_minimum_width(1, 100)
-	#_scene_tree.set_column_custom_minimum_width(2, 100)
-	#_scene_tree.set_column_custom_minimum_width(3, 110)
+
+	# Компактные ширины колонок.
+	_scene_tree.set_column_custom_minimum_width(0, 58)
+	_scene_tree.set_column_custom_minimum_width(1, 65)
+	_scene_tree.set_column_custom_minimum_width(2, 60)
+	_scene_tree.set_column_custom_minimum_width(3, 48)
+	_scene_tree.set_column_custom_minimum_width(4, 85)
+
+	# Колонки занимают доступное пространство,
+	# а длинное содержимое не растягивает таблицу.
+	for column in range(_scene_tree.columns):
+		_scene_tree.set_column_expand(column, true)
+		_scene_tree.set_column_clip_content(column, true)
+		_scene_tree.set_column_expand_ratio(column, 1)
+
+	_scene_tree.set_column_expand_ratio(4, 2)
+
+	_scene_tree.scroll_horizontal_enabled = true
+	_scene_tree.scroll_vertical_enabled = true
 	_scene_tree.set_column_expand(4, true)
 	_scene_tree.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_scene_tree.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -134,7 +149,7 @@ func _build_scene_tab(tabs: TabContainer) -> void:
 	_scene_details = RichTextLabel.new()
 	_scene_details.name = "ПодробностиДвери"
 	_scene_details.bbcode_enabled = true
-	_scene_details.fit_content = true
+	_scene_details.fit_content = false
 	_scene_details.scroll_active = true
 	_scene_details.selection_enabled = true
 	_scene_details.size_flags_horizontal = Control.SIZE_EXPAND_FILL
@@ -190,9 +205,20 @@ func _build_runtime_tab(tabs: TabContainer) -> void:
 	_runtime_tree.set_column_title(0, "Время")
 	_runtime_tree.set_column_title(1, "Результат")
 	_runtime_tree.set_column_title(2, "Переход")
-	#_runtime_tree.set_column_custom_minimum_width(0, 78)
-	#_runtime_tree.set_column_custom_minimum_width(1, 100)
-	_runtime_tree.set_column_expand(2, true)
+
+	_runtime_tree.set_column_custom_minimum_width(0, 60)
+	_runtime_tree.set_column_custom_minimum_width(1, 80)
+	_runtime_tree.set_column_custom_minimum_width(2, 100)
+
+	for column in range(_runtime_tree.columns):
+		_runtime_tree.set_column_expand(column, true)
+		_runtime_tree.set_column_clip_content(column, true)
+		_runtime_tree.set_column_expand_ratio(column, 1)
+
+	_runtime_tree.set_column_expand_ratio(2, 2)
+
+	_runtime_tree.scroll_horizontal_enabled = true
+	_runtime_tree.scroll_vertical_enabled = true
 	_runtime_tree.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_runtime_tree.size_flags_vertical = Control.SIZE_EXPAND_FILL
 	#_runtime_tree.custom_minimum_size = Vector2(560.0, 250.0)
@@ -205,11 +231,10 @@ func _build_runtime_tab(tabs: TabContainer) -> void:
 	_runtime_details = RichTextLabel.new()
 	_runtime_details.name = "ПодробностиСобытияДвери"
 	_runtime_details.bbcode_enabled = true
-	_runtime_details.fit_content = true
+	_runtime_details.fit_content = false
 	_runtime_details.scroll_active = true
 	_runtime_details.selection_enabled = true
 	_runtime_details.size_flags_horizontal = Control.SIZE_EXPAND_FILL
-	#_runtime_details.custom_minimum_size = Vector2(560.0, 120.0)
 	_runtime_details.autowrap_mode = TextServer.AUTOWRAP_WORD_SMART
 	_runtime_details.size_flags_horizontal = Control.SIZE_EXPAND_FILL
 	_runtime_details.size_flags_vertical = Control.SIZE_EXPAND_FILL
@@ -259,8 +284,16 @@ func refresh_scene_report() -> void:
 		_scene_rows.append(row)
 		counts[row["category"]] += 1
 
-	_scene_summary.text = "Всего: %d  ·  работают: %d  ·  предупреждения: %d  ·  ошибки: %d  ·  своя логика: %d" % [
-		doors.size(), counts["OK"], counts["WARN"], counts["ERROR"], counts["CUSTOM"]
+	_scene_summary.text = "Дверей: %d · проблем: %d" % [
+		doors.size(),
+		counts["WARN"] + counts["ERROR"]
+	]
+
+	_scene_summary.tooltip_text = "Работают: %d · предупреждения: %d · ошибки: %d · своя логика: %d" % [
+		counts["OK"],
+		counts["WARN"],
+		counts["ERROR"],
+		counts["CUSTOM"]
 	]
 	_rebuild_scene_tree()
 
@@ -338,7 +371,17 @@ func _rebuild_scene_tree(_enabled: bool = false) -> void:
 		item.set_text(0, str(row["status"]))
 		item.set_text(1, str((row["room"] as Node).name) if is_instance_valid(row["room"]) else "(без комнаты)")
 		item.set_text(2, str(source.name))
-		item.set_text(3, str(row["source_id"]))
+		var displayed_id := str(row["source_id"])
+
+		# Автоматический ID фактически является путём узла.
+		# Для таблицы достаточно обозначения "авто".
+		if not row["manual_id"]:
+			displayed_id = "авто"
+		elif displayed_id.length() > 14:
+			displayed_id = displayed_id.left(13) + "…"
+
+		item.set_text(3, displayed_id)
+		item.set_tooltip_text(3, str(row["source_id"]))
 		var transition_text := ""
 		if is_instance_valid(target):
 			transition_text = "%s / %s" % [str((row["target_room"] as Node).name) if is_instance_valid(row["target_room"]) else "?", str(target.name)]
