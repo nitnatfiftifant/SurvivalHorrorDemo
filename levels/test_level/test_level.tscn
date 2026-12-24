@@ -82,12 +82,12 @@ size = Vector3(2, 4, 3)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 0, 11)
 script = ExtResource("2_21gvb")
 
-[node name="DoorStart" parent="NavigationRegion3D/Room1" unique_id=104208447 instance=ExtResource("4_v7owi")]
+[node name="Door1" parent="NavigationRegion3D/Room1" unique_id=104208447 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, 2.5, 0, -1.5)
 door_id = &"1_entry"
 target_door_id = &"0"
 
-[node name="Door1" parent="NavigationRegion3D/Room1" unique_id=1115095773 instance=ExtResource("4_v7owi")]
+[node name="Door2" parent="NavigationRegion3D/Room1" unique_id=1115095773 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.7000008, 0, -1.5)
 door_id = &"1_exit"
 target_door_id = &"2_entry"
@@ -169,7 +169,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 0, -7)
 script = ExtResource("2_21gvb")
 metadata/_custom_type_script = "uid://dbogqatwhuils"
 
-[node name="Door3" parent="NavigationRegion3D/Room3" unique_id=386198704 instance=ExtResource("4_v7owi")]
+[node name="Door1" parent="NavigationRegion3D/Room3" unique_id=386198704 instance=ExtResource("4_v7owi")]
 transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 1.5999985, 0, 2)
 door_id = &"secret_room"
 target_door_id = &"2_exit_2"

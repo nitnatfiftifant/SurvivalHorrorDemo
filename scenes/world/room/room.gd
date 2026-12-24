@@ -1,8 +1,4 @@
 class_name Room extends Node3D
-"""
-Комната управляет своей камерой, дверями и спавнерами врагов.
-Переходы между комнатами централизованно обрабатывает Level.
-"""
 
 @export var is_start_room: bool = false
 
