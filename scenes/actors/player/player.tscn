@@ -2,6 +2,7 @@
 
 [ext_resource type="Script" uid="uid://doebw2obj40r5" path="res://scenes/actors/player/player.gd" id="1_mv1ah"]
 [ext_resource type="PackedScene" uid="uid://cmjc3rci0qvur" path="res://assets/characters/player/girl/Girl.fbx" id="2_l17oj"]
+[ext_resource type="Script" uid="uid://dfdmt8y8sjaia" path="res://components/health_component/health_component.gd" id="3_health"]
 
 [sub_resource type="CapsuleShape3D" id="CapsuleShape3D_iaaoe"]
 radius = 0.3
@@ -26,3 +27,7 @@ target_position = Vector3(0, 0, -2)
 [node name="WeaponRaycast" type="RayCast3D" parent="." unique_id=133000333]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.4, 0)
 target_position = Vector3(0, 0, -4)
+
+[node name="HealthComponent" type="Node" parent="."]
+script = ExtResource("3_health")
+metadata/_custom_type_script = "uid://dfdmt8y8sjaia"

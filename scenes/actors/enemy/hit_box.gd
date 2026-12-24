@@ -1,28 +1,44 @@
 extends Area3D
 class_name HitBox
 
-signal is_detect
+signal target_entered
+signal target_exited
 
-var targets:Array[CharacterBody3D]
+@export var damage: int = 30
+var targets: Array[Player] = []
 
-var damage:=30
 
-func anim_finished(anim:String):
-	if anim == "Attack":
-		course_damage()
-		get_parent().is_can_move = true
+func has_targets() -> bool:
+	_prune_invalid_targets()
+	return not targets.is_empty()
 
-func course_damage():
-	if targets.is_empty() == false:
-		for i in targets:
-			i.health_manager.take_damage(damage)
-		is_detect.emit()
+
+func apply_damage() -> void:
+	_prune_invalid_targets()
+	for target in targets:
+		if target.health_component:
+			target.health_component.take_damage(damage)
+
+
+func _prune_invalid_targets() -> void:
+	for index in range(targets.size() - 1, -1, -1):
+		if not is_instance_valid(targets[index]) or not targets[index].is_inside_tree():
+			targets.remove_at(index)
+
 
 func _on_body_entered(body: Node3D) -> void:
-	if body is Player:
-		targets.append(body)
-		get_parent().is_can_move = false
+	var player := body as Player
+	if player == null or targets.has(player):
+		return
+
+	targets.append(player)
+	target_entered.emit()
+
 
 func _on_body_exited(body: Node3D) -> void:
-	if body is CharacterBody3D:
-		targets.erase(body)
+	var player := body as Player
+	if player == null or not targets.has(player):
+		return
+
+	targets.erase(player)
+	target_exited.emit()
