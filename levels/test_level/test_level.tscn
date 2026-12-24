@@ -17,7 +17,6 @@ ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
 sky_material = SubResource("ProceduralSkyMaterial_brg3y")
 
 [sub_resource type="Environment" id="Environment_up0yw"]
-background_mode = 1
 sky = SubResource("Sky_0cvxl")
 fog_enabled = true
 fog_light_color = Color(0, 0, 0, 1)
@@ -29,12 +28,6 @@ vertices = PackedVector3Array(60.75, 0.5, -8.25, 60.75, 0.5, -5.5, 65.5, 0.5, -5
 polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(6, 5, 4), PackedInt32Array(7, 6, 8), PackedInt32Array(8, 6, 4), PackedInt32Array(8, 4, 9), PackedInt32Array(9, 10, 8), PackedInt32Array(12, 7, 11), PackedInt32Array(11, 7, 8), PackedInt32Array(14, 13, 15), PackedInt32Array(15, 13, 16), PackedInt32Array(19, 18, 17), PackedInt32Array(20, 15, 21), PackedInt32Array(21, 15, 16), PackedInt32Array(21, 16, 22), PackedInt32Array(25, 24, 23), PackedInt32Array(27, 26, 28), PackedInt32Array(28, 26, 29), PackedInt32Array(14, 30, 27), PackedInt32Array(27, 30, 31), PackedInt32Array(32, 28, 33), PackedInt32Array(33, 28, 29), PackedInt32Array(32, 33, 16), PackedInt32Array(16, 33, 22), PackedInt32Array(36, 35, 34), PackedInt32Array(25, 30, 24), PackedInt32Array(20, 21, 37), PackedInt32Array(37, 21, 24), PackedInt32Array(19, 17, 38), PackedInt32Array(25, 23, 39), PackedInt32Array(21, 22, 40), PackedInt32Array(40, 22, 18), PackedInt32Array(39, 18, 25), PackedInt32Array(25, 18, 19), PackedInt32Array(18, 39, 40), PackedInt32Array(19, 38, 41), PackedInt32Array(41, 38, 42), PackedInt32Array(30, 14, 43), PackedInt32Array(36, 44, 35), PackedInt32Array(35, 44, 29), PackedInt32Array(29, 44, 42), PackedInt32Array(43, 37, 30), PackedInt32Array(30, 37, 24), PackedInt32Array(29, 42, 33), PackedInt32Array(33, 42, 38), PackedInt32Array(27, 13, 14), PackedInt32Array(45, 26, 31), PackedInt32Array(31, 26, 27), PackedInt32Array(45, 31, 34), PackedInt32Array(34, 31, 36), PackedInt32Array(47, 46, 48), PackedInt32Array(48, 46, 49), PackedInt32Array(51, 50, 46), PackedInt32Array(46, 50, 49), PackedInt32Array(53, 52, 54), PackedInt32Array(54, 52, 55), PackedInt32Array(57, 56, 58), PackedInt32Array(58, 56, 59), PackedInt32Array(52, 58, 55), PackedInt32Array(55, 58, 59), PackedInt32Array(41, 60, 19), PackedInt32Array(19, 60, 61), PackedInt32Array(44, 36, 62), PackedInt32Array(62, 36, 61), PackedInt32Array(61, 60, 62)]
 geometry_parsed_geometry_type = 1
 geometry_collision_mask = 4278190081
-
-[sub_resource type="PlaneMesh" id="PlaneMesh_okgj3"]
-size = Vector2(200, 200)
-
-[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_0ku8u"]
-data = PackedVector3Array(100, 0, 100, -100, 0, 100, 100, 0, -100, -100, 0, 100, -100, 0, -100, 100, 0, -100)
 
 [node name="TestLevel" type="Node3D" unique_id=710568327]
 script = ExtResource("1_v1acv")
@@ -59,15 +52,16 @@ script = ExtResource("2_21gvb")
 is_start_room = true
 
 [node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room0" unique_id=1640216372]
-transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
-projection = 1
-size = 8.0
+transform = Transform3D(-0.67104876, -0.5479186, 0.49947855, 0, 0.6736845, 0.73901916, -0.74141324, 0.49591792, -0.4520751, 1.39048, 3.5296462, -2.0878897)
+projection = 2
+size = 0.119
 script = ExtResource("3_tn4ko")
 metadata/_custom_type_script = "uid://c580xieqxyebp"
 
-[node name="DoorStart" parent="NavigationRegion3D/Room0" unique_id=197771670 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="DoorStart" parent="NavigationRegion3D/Room0" unique_id=197771670 instance=ExtResource("4_v7owi")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -1.8999996)
-connect_door = NodePath("../../Room1/DoorStart")
+door_id = &"0"
+target_door_id = &"1_entry"
 
 [node name="StartRoom" type="CSGCombiner3D" parent="NavigationRegion3D/Room0" unique_id=411554787]
 material_override = ExtResource("5_81dj1")
@@ -88,20 +82,21 @@ size = Vector3(2, 4, 3)
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 0, 11)
 script = ExtResource("2_21gvb")
 
-[node name="DoorStart" parent="NavigationRegion3D/Room1" unique_id=104208447 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="DoorStart" parent="NavigationRegion3D/Room1" unique_id=104208447 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, 2.5, 0, -1.5)
-connect_door = NodePath("../../Room0/DoorStart")
+door_id = &"1_entry"
+target_door_id = &"0"
 
-[node name="Door1" parent="NavigationRegion3D/Room1" unique_id=1115095773 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door1" parent="NavigationRegion3D/Room1" unique_id=1115095773 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.7000008, 0, -1.5)
-connect_door = NodePath("../../Room2/Door1")
+door_id = &"1_exit"
+target_door_id = &"2_entry"
 
 [node name="EnemySpawn" parent="NavigationRegion3D/Room1" unique_id=1558781635 instance=ExtResource("6_mmwcm")]
 transform = Transform3D(0.16552967, 0, 0.9862048, 0, 1, 0, -0.9862048, 0, 0.16552967, -0.29999924, 0, 2.3000002)
 
 [node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room1" unique_id=594095459]
-transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
-projection = 1
+transform = Transform3D(0.9999448, 0.010294744, -0.0021135916, 0, 0.20111299, 0.97956806, 0.010509473, -0.97951394, 0.20110188, -0.057533264, 6.0156307, 2.3963957)
 size = 8.0
 script = ExtResource("3_tn4ko")
 metadata/_custom_type_script = "uid://c580xieqxyebp"
@@ -126,27 +121,30 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57, 0, 9)
 script = ExtResource("2_21gvb")
 metadata/_custom_type_script = "uid://dbogqatwhuils"
 
-[node name="Door1" parent="NavigationRegion3D/Room2" unique_id=762399914 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door1" parent="NavigationRegion3D/Room2" unique_id=762399914 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.5999985, 0, 10)
-connect_door = NodePath("../../Room1/Door1")
+door_id = &"2_entry"
+target_door_id = &"1_exit"
 
-[node name="Door2" parent="NavigationRegion3D/Room2" unique_id=327650974 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door2" parent="NavigationRegion3D/Room2" unique_id=327650974 instance=ExtResource("4_v7owi")]
 transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, -5, 0, 2)
-connect_door = NodePath("../../Room4/Door2")
+door_id = &"2_exit_1"
+target_door_id = &"3_entry"
 
-[node name="Door3" parent="NavigationRegion3D/Room2" unique_id=1736015977 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door3" parent="NavigationRegion3D/Room2" unique_id=1736015977 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-2.1855693e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855693e-07, 6.4000015, 0, -3.9)
-connect_door = NodePath("../../Room3/Door3")
+door_id = &"2_exit_2"
+target_door_id = &"secret_room"
 
 [node name="EnemySpawn" parent="NavigationRegion3D/Room2" unique_id=212407616 instance=ExtResource("6_mmwcm")]
 transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1, 0, 2.1999998)
 
 [node name="PivotCamera" type="Node3D" parent="NavigationRegion3D/Room2" unique_id=147478505]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5999985, 0, 9.900002)
 script = ExtResource("7_umisj")
 
 [node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room2/PivotCamera" unique_id=2043975639]
-transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
-projection = 1
+transform = Transform3D(-0.0025806278, -0.87162197, 0.49017194, 0, 0.4901736, 0.8716248, -0.99999666, 0.0022493394, -0.0012649555, 2.002327, 4.6437955, -2.1194286)
 size = 8.0
 script = ExtResource("3_tn4ko")
 is_move = true
@@ -171,13 +169,13 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 0, -7)
 script = ExtResource("2_21gvb")
 metadata/_custom_type_script = "uid://dbogqatwhuils"
 
-[node name="Door3" parent="NavigationRegion3D/Room3" unique_id=386198704 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door3" parent="NavigationRegion3D/Room3" unique_id=386198704 instance=ExtResource("4_v7owi")]
 transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 1.5999985, 0, 2)
-connect_door = NodePath("../../Room2/Door3")
+door_id = &"secret_room"
+target_door_id = &"2_exit_2"
 
 [node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room3" unique_id=824931192]
-transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
-projection = 1
+transform = Transform3D(-0.84477234, -0.49858683, 0.19434759, 0, 0.36318102, 0.93171865, -0.535126, 0.78709006, -0.30680528, 1.1722412, 4.8920527, -1.3418007)
 size = 8.0
 script = ExtResource("3_tn4ko")
 metadata/_custom_type_script = "uid://c580xieqxyebp"
@@ -199,14 +197,15 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 11)
 script = ExtResource("2_21gvb")
 metadata/_custom_type_script = "uid://dbogqatwhuils"
 
-[node name="Door2" parent="NavigationRegion3D/Room4" unique_id=872893957 node_paths=PackedStringArray("connect_door") instance=ExtResource("4_v7owi")]
+[node name="Door2" parent="NavigationRegion3D/Room4" unique_id=872893957 instance=ExtResource("4_v7owi")]
 transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5, 0, -5.9604645e-08)
-connect_door = NodePath("../../Room2/Door2")
+door_id = &"3_entry"
+target_door_id = &"2_exit_1"
 
 [node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room4" unique_id=1923587147]
-transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
-projection = 1
-size = 8.0
+transform = Transform3D(-0.9997214, -0.023604188, 1.8795412e-05, 0, 0.0007962743, 0.9999997, -0.023604196, 0.9997211, -0.0007960524, -0.007552147, 7.921174, 0.13042545)
+projection = 2
+size = 0.067
 script = ExtResource("3_tn4ko")
 metadata/_custom_type_script = "uid://c580xieqxyebp"
 
@@ -221,9 +220,9 @@ material_override = ExtResource("5_81dj1")
 use_collision = true
 
 [node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4" unique_id=1188310873]
-transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.05, 0)
 flip_faces = true
-size = Vector3(10, 4, 7)
+size = Vector3(10, 4.1, 7)
 
 [node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D" unique_id=164598545]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1.5)
@@ -263,14 +262,3 @@ size = Vector3(1, 4, 1)
 
 [node name="Player" parent="." unique_id=1333229409 instance=ExtResource("8_hwfu5")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.42465, 0, 11.26059)
-
-[node name="MousePlane" type="StaticBody3D" parent="." unique_id=1616240385]
-visible = false
-collision_layer = 2147483648
-collision_mask = 0
-
-[node name="MeshInstance3D" type="MeshInstance3D" parent="MousePlane" unique_id=1542885103]
-mesh = SubResource("PlaneMesh_okgj3")
-
-[node name="CollisionShape3D" type="CollisionShape3D" parent="MousePlane" unique_id=144929526]
-shape = SubResource("ConcavePolygonShape3D_0ku8u")

@@ -2,5 +2,5 @@
 
 [ext_resource type="Script" uid="uid://dbogqatwhuils" path="res://scenes/world/room/room.gd" id="1_reyav"]
 
-[node name="Room" type="Node3D"]
+[node name="Room" type="Node3D" unique_id=184395703]
 script = ExtResource("1_reyav")
