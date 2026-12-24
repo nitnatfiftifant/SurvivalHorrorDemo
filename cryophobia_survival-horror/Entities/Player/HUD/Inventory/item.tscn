@@ -1,0 +1,23 @@
+[gd_scene load_steps=4 format=3 uid="uid://2nnmc27gud3v"]
+
+[ext_resource type="Texture2D" uid="uid://b0c28rpghtaoo" path="res://Assets/Textures/HUD/ItemButton/Empty.JPG" id="1_svp87"]
+[ext_resource type="Texture2D" uid="uid://cqxxj84cixfnw" path="res://Assets/Textures/HUD/White.JPG" id="2_jpsna"]
+[ext_resource type="Script" uid="uid://b38btdh1bvikt" path="res://Entities/Player/HUD/Inventory/item_button.gd" id="3_r5rf4"]
+
+[node name="Item1" type="TextureButton"]
+size_flags_horizontal = 6
+size_flags_vertical = 4
+texture_normal = ExtResource("1_svp87")
+texture_pressed = ExtResource("2_jpsna")
+script = ExtResource("3_r5rf4")
+
+[node name="Icon" type="TextureButton" parent="."]
+layout_mode = 0
+offset_right = 128.0
+offset_bottom = 128.0
+size_flags_horizontal = 6
+size_flags_vertical = 4
+mouse_filter = 2
+disabled = true
+action_mode = 0
+keep_pressed_outside = true

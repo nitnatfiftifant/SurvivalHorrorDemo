@@ -1,0 +1,13 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://cv688bry2bc36"]
+
+[sub_resource type="GDScript" id="GDScript_lo8qv"]
+script/source = "extends ConsumableItem
+"
+
+[resource]
+resource_local_to_scene = true
+script = SubResource("GDScript_lo8qv")
+size_stack = 24
+is_patron = true
+name_item = "Pistol Patrons"
+description_item = "The caliber isn't large, but it's something"

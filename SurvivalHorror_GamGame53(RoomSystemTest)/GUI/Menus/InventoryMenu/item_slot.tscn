@@ -1,0 +1,61 @@
+[gd_scene load_steps=4 format=3 uid="uid://jbc25gswq4px"]
+
+[ext_resource type="Texture2D" uid="uid://jd5okpmtporj" path="res://Assets/Textures/Sprites/Pistol.png" id="2_267lm"]
+[ext_resource type="Script" uid="uid://8mgn0fo4aoqu" path="res://GUI/Menus/InventoryMenu/item_slot.gd" id="2_b2xib"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sl22i"]
+content_margin_left = 4.0
+content_margin_top = 4.0
+content_margin_right = 4.0
+content_margin_bottom = 4.0
+bg_color = Color(0.1, 0.1, 0.1, 0.6)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.22352941, 0.3882353, 0.53333336, 1)
+corner_detail = 5
+
+[node name="ItemSlot" type="Button"]
+texture_filter = 1
+custom_minimum_size = Vector2(192, 192)
+anchors_preset = -1
+offset_right = 192.0
+offset_bottom = 192.0
+theme_override_constants/outline_size = 4
+theme_override_constants/icon_max_width = 522
+theme_override_font_sizes/font_size = 32
+theme_override_styles/normal = SubResource("StyleBoxFlat_sl22i")
+alignment = 2
+script = ExtResource("2_b2xib")
+
+[node name="TextureRect" type="TextureRect" parent="."]
+texture_filter = 1
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("2_267lm")
+
+[node name="CountLabel" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = -1
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -56.0
+offset_top = -56.0
+offset_right = -8.0
+offset_bottom = -8.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.83449465, 0.4781385, 0.12759332, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 32
+horizontal_alignment = 2
+vertical_alignment = 2
+
+[connection signal="pressed" from="." to="." method="_on_pressed"]

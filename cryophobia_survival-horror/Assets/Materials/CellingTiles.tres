@@ -1,0 +1,8 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://cw477ciyqsyxi"]
+
+[ext_resource type="Texture2D" uid="uid://dmlfrscg2shqt" path="res://Assets/Textures/Walls/MCSL1.png" id="1_tgvc2"]
+
+[resource]
+albedo_texture = ExtResource("1_tgvc2")
+uv1_triplanar = true
+uv1_world_triplanar = true

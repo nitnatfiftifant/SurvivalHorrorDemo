@@ -1,0 +1,1 @@
+class_name InteractivePanel extends MarginContainer

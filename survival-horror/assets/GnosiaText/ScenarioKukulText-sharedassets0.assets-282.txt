@@ -1,0 +1,2571 @@
+0 MonoBehaviour Base
+ 0 PPtr<GameObject> m_GameObject
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 1 UInt8 m_Enabled = 1
+ 0 PPtr<MonoScript> m_Script
+  0 int m_FileID = 1
+  0 SInt64 m_PathID = 665
+ 1 string m_Name = "ScenarioKukulText"
+ 1 Array sheets (6 items)
+  0 int size = 6
+  [0]
+   0 Sheet sheets
+    1 string name = "Kukul1"
+    1 Array list (25 items)
+     0 int size = 25
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ククルシカがオトメに向けて、身振りで何かを伝えている）"
+        [1]
+         1 string text = "(Kukrushka is trying to tell Otome something using gestures.)"
+        [2]
+         1 string text = "（库库西卡转向乙女，用肢体语言向她表示了什么）"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "プキュキュ！\\nククルシカさんたら、ヘンなことばかり言って"
+        [1]
+         1 string text = "*Squeak squeak!*\\nOh Kukrushka, you're so hilarious!"
+        [2]
+         1 string text = "噗咻咻！\\n库库西卡你真是的，净说些奇怪的话"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ククルシカが……\\n　更に激しく動き出した！）"
+        [1]
+         1 string text = "(Kukrushka...\\nStarts gesturing more vigorously!)"
+        [2]
+         1 string text = "（库库西卡……\\n　做出了更大幅的动作！）"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "プキュー！\\nキュフキュキュキュ、キュキューッ！\\nわ、笑いすぎて苦しいの……"
+        [1]
+         1 string text = "*Keee!*\\n*Squeak SQUEEEAAAK!*\\nAhahaha, I'm laughing so much it hurts!"
+        [2]
+         1 string text = "噗咻！\\n咻咻咻咻，咻咻！\\n笑得肚子都痛了……"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "何してるの？"
+        [1]
+         1 string text = "What's going on?"
+        [2]
+         1 string text = "你们在干嘛？"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "一体何をしているのか、二人にたずねた"
+        [1]
+         1 string text = "You asked the two of them what they're doing."
+        [2]
+         1 string text = "询问两人：你们究竟在干嘛"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（こちらを見たククルシカが、ピタリと動きを止めた）"
+        [1]
+         1 string text = "(Kukrushka looks at you and immediately stops moving.)"
+        [2]
+         1 string text = "（看到了我，库库西卡瞬间停下了动作）"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フキュ、フキュ……{0}さん。\\nさっきからククルシカさんが笑い話してるの。\\nそれがもう、おもしろすぎるので……"
+        [1]
+         1 string text = "*Squeak squeak...* {0}...\\nKukrushka was just telling me a funny story.\\nIt was SO hilarious..."
+        [2]
+         1 string text = "噗咻，噗咻……{0}。\\n库库西卡在跟我讲笑话。\\n实在是太有意思了……"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（さりげなく首を回転させるククルシカ）"
+        [1]
+         1 string text = "(Kukrushka quietly spins her head around.)"
+        [2]
+         1 string text = "（库库西卡若无其事地转着头）"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "プキュフーッ！\\nもう、もうやめて……！"
+        [1]
+         1 string text = "Uwaaahahahaaa!\\nOh my god, stop it...!"
+        [2]
+         1 string text = "噗咻！\\n别，别再说啦……！"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "はたから見ていると、全く意味が分からないが……"
+        [1]
+         1 string text = "You have no idea what Kukrushka is saying..."
+        [2]
+         1 string text = "在旁人看来，完全不明白什么意思……"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あ、あのですね。\\nククルシカさん、体の動きでおしゃべりしてるの"
+        [1]
+         1 string text = "Um, well, you see...\\nKukrushka is speaking through gestures."
+        [2]
+         1 string text = "那……那个。\\n库库西卡是在用肢体语言说话"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "動きが言葉になって聴こえるのです。\\nあたし、イルカだから、耳がいいので"
+        [1]
+         1 string text = "Her movements become sounds, which I can hear.\\nBeing a dolphin, I have really good ears."
+        [2]
+         1 string text = "把动作化作语言说给人听。\\n我是海豚，所以耳朵很灵"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（笑顔でうなずいている）"
+        [1]
+         1 string text = "(She nods with a smile.)"
+        [2]
+         1 string text = "（库库西卡笑着点点头）"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "こんなことできるなんて、ククルシカさん凄いのです！\\n……でも、凄いけど、笑い話にしか使ってくれないの"
+        [1]
+         1 string text = "Kukrushka is amazing, being able to communicate like this!\\nBut... while it certainly is amazing, she only uses it to tell funny stories."
+        [2]
+         1 string text = "连这种事都能做到，库库西卡真厉害！\\n……不过，虽然很厉害，但她只肯跟我讲笑话"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "どんな笑い話？"
+        [1]
+         1 string text = "What kind of story?"
+        [2]
+         1 string text = "什么笑话？"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "どんな笑い話をしていたのか、聞いてみた"
+        [1]
+         1 string text = "You ask what sort of funny story she was telling."
+        [2]
+         1 string text = "询问说：是什么笑话啊"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（首を左右に振っている）"
+        [1]
+         1 string text = "(She shakes her head.)"
+        [2]
+         1 string text = "（库库西卡摇了摇头）"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ごめんなさい、言えないの。\\nククルシカさんのお話、ちょっとブラックだから……"
+        [1]
+         1 string text = "I'm sorry, I can't tell you.\\nKukrushka has a really dark sense of humor..."
+        [2]
+         1 string text = "抱歉，我不能说。\\n因为库库西卡的笑话，有点黑暗……"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：ククルシカ・オトメ"
+        [1]
+         1 string text = "Crew Member Data Update: Kukrushka/Otome"
+        [2]
+         1 string text = "乘客信息更新：库库西卡、乙女"
+  [1]
+   0 Sheet sheets
+    1 string name = "Kukul2"
+    1 Array list (38 items)
+     0 int size = 38
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ククルシカが、レムナンの手をつかんでいる。\\n　一緒に遊ぼう、と誘っているようだ）"
+        [1]
+         1 string text = "(Kukrushka is holding Remnan's hand.\\nShe seems to be inviting him to play.)"
+        [2]
+         1 string text = "（库库西卡握着雷木楠的手。\\n　似乎在邀请她一起玩）"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "わ……わかりました、から……！\\nそんなに、引っ張らなくて……いい、ですから……"
+        [1]
+         1 string text = "O... OK... Fine...!\\nYou don't have to... pull so hard..."
+        [2]
+         1 string text = "我……我明白了……！\\n不用……这样拉我啦"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "二人は走り去っていった……"
+        [1]
+         1 string text = "The two of them run away..."
+        [2]
+         1 string text = "两个人跑着离开了……"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フフ、全く。\\n若さ、か……"
+        [1]
+         1 string text = "Hehe, look at that.\\nAh, youth..."
+        [2]
+         1 string text = "呵呵，真是青春啊……"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "無垢なる少女が戯れる姿。踊るような肢体。\\n……眺めているだけで、心が洗われるようだよ。\\nそうは思わんかね？"
+        [1]
+         1 string text = "An innocent young girl at play, dancing freely.\\nJust watching her, my heart feels as though it has been purified.\\nDo you not feel the same?"
+        [2]
+         1 string text = "光是看着纯洁的少女嬉戏的样子，\\n感觉内心就得到了洗涤啊。\\n你不这样觉得吗？"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "思う"
+        [1]
+         1 string text = "Sure"
+        [2]
+         1 string text = "的确"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "確かに、自分もそう思う、と答えた"
+        [1]
+         1 string text = "You replied that yeah, sure, you feel the same way."
+        [2]
+         1 string text = "回答说：的确，自己也是这样想的"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フフ、君とは美味い酒が飲めそうだ……"
+        [1]
+         1 string text = "Hehe, I feel you and I would make excellent drinking partners..."
+        [2]
+         1 string text = "呵呵，跟你一起喝酒感觉会很尽兴呢……"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "思わない"
+        [1]
+         1 string text = "Not really"
+        [2]
+         1 string text = "不觉得"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "別にそんなことはないが、と答えた"
+        [1]
+         1 string text = "You replied that no, you don't really feel that way."
+        [2]
+         1 string text = "回答说：并不觉得这样"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フ、それもまた若さ、か……"
+        [1]
+         1 string text = "Heh, that, too, is a sign of youth, I guess..."
+        [2]
+         1 string text = "呵，你这也是一种青春吧……"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "そしてジョナスがククルシカについて語る姿。\\n正直言って、ちょっとキモい。\\nそうは思わんかね？"
+        [1]
+         1 string text = "Jonas all like, talking about Kukrushka like that...\\nReal talk? It's like, hella creepy.\\n\\"Do you not, like, feel the same way?\\""
+        [2]
+         1 string text = "乔纳斯这样谈论库库西卡的样子，\\n老实说，有点恶心呢。\\n你不觉得吗？"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "思う"
+        [1]
+         1 string text = "Sure"
+        [2]
+         1 string text = "没错"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "確かに、自分もそう思う、と答えた"
+        [1]
+         1 string text = "You replied that yeah, sure, you feel the same way."
+        [2]
+         1 string text = "回答说：的确，自己也这样觉得"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フフ、{0}とは美味しいワインが飲めそうだＺＥ……"
+        [1]
+         1 string text = "Hehe, you and me should like, totally go get wasted sometime, {0}..."
+        [2]
+         1 string text = "呵呵，感觉和你一起喝酒会很开心呢……"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "思わない"
+        [1]
+         1 string text = "Nope"
+        [2]
+         1 string text = "不觉得"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "別にそんなことはないが、と答えた"
+        [1]
+         1 string text = "You replied that no, you don't really feel that way."
+        [2]
+         1 string text = "回答说：自己并没这样觉得"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "そおう？\\nＳＱちゃん的にはＮＧだなー"
+        [1]
+         1 string text = "Whaaat? For reals?!\\nOK, I like, don't even get you right now..."
+        [2]
+         1 string text = "是吗？\\n人家反正是吃不消"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……お前達には。\\nアレが、人間に見えるのですか？"
+        [1]
+         1 string text = "To you people...\\nThat thing appears human, doesn't it?"
+        [2]
+         1 string text = "……你们几个。\\n把那东西当成是人类吗？"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "へ？\\nアレって、ククルシカのコト？"
+        [1]
+         1 string text = "Hm?\\n\\"That thing\\"? Do you mean Kukrushka?"
+        [2]
+         1 string text = "嘿？\\n那东西？是说库库西卡吗？"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "諸君。\\nアレをアレ呼ばわりするのは、やめて貰おうか"
+        [1]
+         1 string text = "AHEM!\\nI would ask you to refrain from referring to it as \\"that\\"."
+        [2]
+         1 string text = "诸位。\\n能不能别把那东西喊成那东西啊"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ナニ言ってんの……？\\nえーとつまり、夕里子的には、ククルシカってグノーシアぽいよねーとか、そゆコト？"
+        [1]
+         1 string text = "What are you even like, talking about...?\\nSo like, according to Yuriko, Kukrushka is like, Gnosia-ish...? Or something...?"
+        [2]
+         1 string text = "你在说什么呢……？\\n呃，也就是说，在夕里子看来，库库西卡像是古诺希亚吗？"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "聞き捨てならんな。\\nアレはグノーシアなどではあり得ぬ。このジョナスが保証しよう。\\n告発を取り下げ給え"
+        [1]
+         1 string text = "Now this, I cannot abide.\\nIt could not possibly be Gnosia. I, Jonas, GUARANTEE IT!\\nRetract your accusation at once!"
+        [2]
+         1 string text = "这可不能装没听见呢。\\n那东西才不可能是古诺希亚。我乔纳斯敢打包票。\\n给我撤回你的控告"
+     [28]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアなど、さして人間と変わるまい。\\nククルシカは、もっと――別の物です。\\n……違いますか、ジョナス？"
+        [1]
+         1 string text = "Gnosia are not so different from humans.\\nKukrushka is something... else entirely.\\nIsn't that right, Jonas?"
+        [2]
+         1 string text = "古诺希亚和人类并没有多大区别。\\n库库西卡……则是更加不同的东西。\\n……我说的不对吗？乔纳斯？"
+     [29]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [30]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジョナスが黙っちった！\\nこれはアヤシイっスよ、夕里子先輩！\\nさて、ククルシカの正体はいかに……！？"
+        [1]
+         1 string text = "Jonas is like, silent!\\nYuriko! This is getting suuuper juicy!\\nOK, so like, what exactly is Kukrushka then...?!"
+        [2]
+         1 string text = "乔纳斯不吭声了！\\n这真是可疑啊，夕里子前辈！\\n那么，库库西卡的真身究竟是……！？"
+     [31]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "この宙は深く、そして暗い……"
+        [1]
+         1 string text = "This universe is deep, and dark..."
+        [2]
+         1 string text = "这个宇宙，深邃而又黑暗……"
+     [32]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "強引にゴマカした！　ヒドい！"
+        [1]
+         1 string text = "OMG he like, totally tried to change the subject! FAIL!"
+        [2]
+         1 string text = "强行岔开话题了！　好过分！"
+     [33]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フフ……覚えておくことだ、夕里子よ。\\n闇は近づく者を呑み込む。いとも簡単に、だ"
+        [1]
+         1 string text = "Hehe... Remember this, Yuriko.\\nThe darkness swallows up those who venture near it. And with ease..."
+        [2]
+         1 string text = "呵呵……给我记住了，夕里子。\\n黑暗会轻而易举地吞噬靠近它的人"
+     [34]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ええ、期待していますよ"
+        [1]
+         1 string text = "I will remember it. And my expectations are quite high."
+        [2]
+         1 string text = "嗯嗯，我期待着呢"
+     [35]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……ふたりとも行っちった"
+        [1]
+         1 string text = "Um... they're both, like, so weird...?"
+        [2]
+         1 string text = "……两个人都离开了"
+     [36]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結局のトコ、ククルシカって何なのん？\\nうー、モヤモヤするＺＥ……"
+        [1]
+         1 string text = "OK so like, what *IS* Kukrushka, then...?\\nThis is like, totally gonna bother me..."
+        [2]
+         1 string text = "说到底，库库西卡究竟是什么呢？\\n呜，真让人好奇啊……"
+     [37]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：ジョナス・ククルシカ"
+        [1]
+         1 string text = "Crew Member Data Update: Jonas/Kukrushka"
+        [2]
+         1 string text = "乘客信息更新：乔纳斯，库库西卡"
+  [2]
+   0 Sheet sheets
+    1 string name = "Kukul3"
+    1 Array list (28 items)
+     0 int size = 28
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ループ作成後"
+        [1]
+         1 string text = "After loop creation"
+        [2]
+         1 string text = "轮回生成后"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "みんな眠ろう"
+        [1]
+         1 string text = "Everybody sleep"
+        [2]
+         1 string text = "都去冷冻睡眠吧"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（自分とレムナンは留守番だから、全部任せてみんなは休んで、と。\\n　そう言っているようだ）"
+        [1]
+         1 string text = "(Kukrushka seems to be saying that she and Remnan were on Guard Duty,\\nso to go ahead and relax and leave everything to them.)"
+        [2]
+         1 string text = "（库库西卡似乎在说：“因为自己和雷木楠是留舰者，\\n所以可以交给他们，其他人都去休息吧”）"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "キュ！　いいと思うの。\\nお二人は絶対にグノーシアさんじゃないので、他のみんながコールドスリープしたら、もう大丈夫なのです"
+        [1]
+         1 string text = "*Squeak!* I'm fine with that.\\nThese two are definitely not Gnosia, so if everyone else goes into cold sleep,\\neverything will be fine."
+        [2]
+         1 string text = "咻！　我觉得挺好的。\\n这两个人绝对不是古诺希亚，其他人都去冷冻睡眠就没问题了"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "なるほど……留守番以外、全員コールドスリープか。\\n試す価値はあるかもしれないな。\\nレムナンも、それで良いの？"
+        [1]
+         1 string text = "I see... So cold sleep for everyone except those on Guard Duty.\\nIt may be worth giving a shot.\\nRemnan, are you OK with this, too?"
+        [2]
+         1 string text = "原来如此……除了留舰者之外其他人全都冷冻睡眠吗。\\n或许有值得一试的价值。\\n雷木楠你觉得可以吗？"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ええ、僕は……構いません。\\n後の、ことは……やって、おきますから"
+        [1]
+         1 string text = "Yes, I... don't mind.\\nWe'll... take care of everything..."
+        [2]
+         1 string text = "嗯嗯，我……没问题。\\n之后……我们会妥善处理的"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "次の寄港地まで、船を維持するだけだしね。\\nレムナンやククルシカが無能でも、ＬｅＶｉが何とかしてくれるンじゃない？"
+        [1]
+         1 string text = "You'd simply have to maintain the ship till the next port.\\nEven if Remnan and Kukrushka were completely useless,\\nLeVi would help them anyway, right?"
+        [2]
+         1 string text = "毕竟只是在到达下个港口前维持舰内情况就行。\\n哪怕雷木楠和库库西卡再无能，ＬｅＶｉ也能帮衬好的吧？"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（大丈夫だから、任せて、と。\\n　皆を安心させるように微笑むククルシカ）"
+        [1]
+         1 string text = "(It's fine, leave everything to us,\\nsmiles Kukrushka, putting everyone at ease.)"
+        [2]
+         1 string text = "（库库西卡微笑着，仿佛在说：\\n“没关系的，大家都放心交给我们吧”）"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "みんな休んで"
+        [1]
+         1 string text = "Everyone rest."
+        [2]
+         1 string text = "大家都休息吧"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "CSルーム"
+        [1]
+         1 string text = "CS Room"
+        [2]
+         1 string text = "CS室"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――こんな展開もあり得るんだね。\\nこれまでで一番、穏やかな解決かもしれない"
+        [1]
+         1 string text = "This is a first for me, I believe.\\nI think it's the most peaceful solution we've found so far."
+        [2]
+         1 string text = "——像这样也是可行的啊。\\n或许这是至今为止最稳妥的方案了"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "私たちは多分、ここでループするだろうけど。\\nたまには良いね。互いを疑うことのない、休息のような回があっても"
+        [1]
+         1 string text = "We'll probably loop here anyway, but still.\\nSometimes it's nice to be able to rest for a loop,\\nwithout all the suspicion and doubts and such."
+        [2]
+         1 string text = "我们大概就要进入轮回了。\\n像这样不用怀疑，休息一下，偶尔来一次也挺不错的"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "それじゃ、今回はゆっくり休もう。\\nまた次のループでね"
+        [1]
+         1 string text = "Alright then, let's go get some rest.\\nSee you in the next loop."
+        [2]
+         1 string text = "那么，这次就好好休息吧。\\n下个轮回见"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ、レムナン以外の全員が\\nコールドスリープしました"
+        [1]
+         1 string text = "Everyone except for Kukrushka and Remnan\\nhave been put into cold sleep."
+        [2]
+         1 string text = "库库西卡和雷木楠之外的人\\n全都进入了冷冻睡眠"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……て"
+        [1]
+         1 string text = "...here!"
+        [2]
+         1 string text = "……起来"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……きてください！　早く！"
+        [1]
+         1 string text = "...come here! Quickly!"
+        [2]
+         1 string text = "……快起来，快一点！"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ここは……コールドスリープルーム？\\nまだループしていないようだが……"
+        [1]
+         1 string text = "This is... the cold sleep room?\\nIt seems you haven't looped yet..."
+        [2]
+         1 string text = "这里……是冷冻睡眠室？\\n好像还没有进入轮回啊……"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "早く、隠れて下さい！\\nでないと……{0}さんも……！"
+        [1]
+         1 string text = "Hide, quickly!\\nOr else... {0}, you'll also be...!"
+        [2]
+         1 string text = "快点躲起来！\\n{0}你也是！　不然的话……"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "もう、{0}さんしか、いないんですッ！\\n他のみんなは、みんなは……船外に、放り出されて……"
+        [1]
+         1 string text = "{0}, you're the only one left!\\nEveryone... everyone else has been... ejected from the ship..."
+        [2]
+         1 string text = "现在已经只剩下你了！\\n其他人，都被……扔出了舰外……"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "今すぐ、ここから出てください！\\nアレが、来る前に……！"
+        [1]
+         1 string text = "Please, get out of here! Now!\\nBefore... before it comes...!"
+        [2]
+         1 string text = "现在马上离开这里！\\n在那东西来之前……！"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "アレ……？\\n今起きているのは、留守番だったレムナンと……ククルシカ？"
+        [1]
+         1 string text = "It...?\\nThe only ones awake now are those who were on Guard Duty, so Remnan and...\\n...Kukrushka...?"
+        [2]
+         1 string text = "那东西……？\\n现在苏醒着的，是身为留舰者的雷木楠还有……库库西卡吧？"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ？　そんな名前じゃない！\\nそれにアレは、元々人間じゃ――"
+        [1]
+         1 string text = "Kukrushka? That's not its name!\\nI mean, it wasn't even human to beg-..."
+        [2]
+         1 string text = "库库西卡？　她才不叫这个！\\n而且那东西，本身就不是人类——"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――！"
+        [1]
+         1 string text = "...!"
+        [2]
+         1 string text = "——！"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あ……ああぁ……"
+        [1]
+         1 string text = "Aah... Aaaaaah..."
+        [2]
+         1 string text = "啊……啊啊啊……"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：ククルシカ"
+        [1]
+         1 string text = "Crew Member Data Update: Kukrushka"
+        [2]
+         1 string text = "乘客信息更新：库库西卡"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了条件を満たしました。\\n結果を表示します"
+        [1]
+         1 string text = "Clear conditions have been fulfilled.\\nResults will be displayed."
+        [2]
+         1 string text = "已满足结束条件。\\n下面显示结果"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカが皆を殺した"
+        [1]
+         1 string text = "Kukrushka killed everyone."
+        [2]
+         1 string text = "库库西卡杀了所有人"
+  [3]
+   0 Sheet sheets
+    1 string name = "Kukul4"
+    1 Array list (43 items)
+     0 int size = 43
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "別れを告げる"
+        [1]
+         1 string text = "Say goodbye"
+        [2]
+         1 string text = "告别"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ、嗚呼ククルシカよ……。\\nせめてもの手向けに、このジョナスが送ってやろう"
+        [1]
+         1 string text = "Kukrushka, ah, Kukrushka...\\nLet me, JONAS! Send you off, at the very least..."
+        [2]
+         1 string text = "库库西卡，啊啊，库库西卡……\\n至少让我乔纳斯，送你最后一程吧"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reseve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "メインコンソール"
+        [1]
+         1 string text = "Main Console"
+        [2]
+         1 string text = "主控制室"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "全てのグノーシアがコールドスリープしました"
+        [1]
+         1 string text = "All Gnosia have been put into cold sleep."
+        [2]
+         1 string text = "所有古诺希亚都已进入冷冻睡眠"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――勝ったね。\\nふふっ、{0}と同じ陣営で良かったよ"
+        [1]
+         1 string text = "We won...\\nHehe, glad we're on the same team, {0}."
+        [2]
+         1 string text = "——赢了呢。\\n呵呵，能和你处在同一阵营真是太好了"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……もうすぐ、時間かな。\\n{0}、次のループでもよろしくね"
+        [1]
+         1 string text = "It's almost time...\\n{0}, see you in the next loop, OK?"
+        [2]
+         1 string text = "……马上，时间就要到了。\\n{0}，下个轮回也请多指教了"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "別れを告げる"
+        [1]
+         1 string text = "Say goodbye"
+        [2]
+         1 string text = "和塞思告别"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "また会おう、と別れを告げた"
+        [1]
+         1 string text = "You bid Setsu farewell."
+        [2]
+         1 string text = "跟塞思告别说：再见了"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "うん。またね"
+        [1]
+         1 string text = "See you soon."
+        [2]
+         1 string text = "嗯。再见了"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あれ？"
+        [1]
+         1 string text = "Huh?"
+        [2]
+         1 string text = "咦？"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ループ、しないな……。\\nどういう事だ？"
+        [1]
+         1 string text = "We're not looping...\\nWhat's going on?"
+        [2]
+         1 string text = "没进入轮回呢……\\n怎么回事？"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ループ終了かも"
+        [1]
+         1 string text = "Maybe we're done"
+        [2]
+         1 string text = "或许轮回结束了"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "もうループしないのかもしれない、と言った"
+        [1]
+         1 string text = "You replied that maybe you're not going to loop anymore."
+        [2]
+         1 string text = "说：说不定轮回已经结束了"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――えっ！？\\nそれは突然過ぎないか？　原因も分からないし"
+        [1]
+         1 string text = "What...?!\\nThat's a bit sudden, don't you think? And we don't even know why..."
+        [2]
+         1 string text = "——哎！？\\n这也太突然了吧？　也不知道是什么原因啊"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "いや、だけど……そんな事もあり得るのか？\\n……とりあえず、船内の状況を確認してみよう。\\n何か異変が起きているかも知れない"
+        [1]
+         1 string text = "But, well... I guess it could be possible, couldn't it?\\nAnyway... let's go check out the rest of the ship.\\nSomething might be going on..."
+        [2]
+         1 string text = "不……这种事究竟有可能吗？\\n……总而言之，先确认下舰内的情况吧。\\n说不定发生了某种异变"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終わってない？"
+        [1]
+         1 string text = "Not over yet?"
+        [2]
+         1 string text = "这轮还没完吗？"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "まだグノーシアが残っているのかもしれない、と言った"
+        [1]
+         1 string text = "You replied that there may still be Gnosia aboard."
+        [2]
+         1 string text = "说：或许还残留着古诺希亚"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "今までの経験上、それは考え難いけれど……。\\n念のためだ。船内を調べてみるよ"
+        [1]
+         1 string text = "In my experience, that's probably not the case...\\nBut just to be safe, let's go check the rest of the ship."
+        [2]
+         1 string text = "基于至今为止的经验，很难想象会是这样……\\n但以防万一，还是调查一下舰内吧"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "一体、何が起きているんだろう……。\\nとりあえず、私は船内を調べてみることにするよ"
+        [1]
+         1 string text = "Just what is going on...?\\nI'm going to check the rest of the ship."
+        [2]
+         1 string text = "究竟……发生了什么呢……\\n总之，我要在舰内调查一下"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――何も、異常は無いね。\\nポッドも確認したけど、全員確実にコールドスリープしていた"
+        [1]
+         1 string text = "Nothing out of the ordinary....\\nI checked the pods, but everyone was properly in cold sleep."
+        [2]
+         1 string text = "——没有任何异常呢。\\n睡眠舱我也确认过了，所有人都确实在冷冻睡眠"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だったら、もしかすると……\\n二度とループは起きないのかもしれない……"
+        [1]
+         1 string text = "So that means...\\nMaybe we won't loop again after all..."
+        [2]
+         1 string text = "那样的话，难不成……\\n轮回已经不会再发生了吗"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――ああ！　どうしよう！\\nまだ心の準備ができてないのに"
+        [1]
+         1 string text = "Ah...! What do I do?!\\nI don't think I'm ready for this yet..."
+        [2]
+         1 string text = "——啊啊！　怎么办呢！\\n我明明都还没做好心理准备"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "どうする……{0}？\\nこのままループが起きないとしたら"
+        [1]
+         1 string text = "Well, what do you think we should do, {0}...?\\nAssuming we don't loop again."
+        [2]
+         1 string text = "怎么办……{0}？\\n如果就这样不继续轮回的话要怎么办才好"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "私は一度、軍に戻らないといけない。\\nその後のことになるけど……もしだよ？\\nもし、{0}が良いならば……"
+        [1]
+         1 string text = "I'll have to return to the military.\\nSo it would be after that, but... If...\\n{0}, if you're OK with it..."
+        [2]
+         1 string text = "那我必须得先回一趟军队才行。\\n在那之后……我是说如果……\\n如果你……愿意的话……"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "私と、一緒に……"
+        [1]
+         1 string text = "Maybe, together, we..."
+        [2]
+         1 string text = "就和我一起……"
+     [28]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "間もなく空間転移を行います。\\n乗員の皆様は、自室にお戻りくださいませ"
+        [1]
+         1 string text = "We will soon be commencing warp.\\nAll crew members, please return to your rooms."
+        [2]
+         1 string text = "马上进行空间转移。\\n请诸位乘客返回自己的房间"
+     [29]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [30]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "や、そうだね。\\n転移して汚染解消の最終チェックをしないと。\\n今後の事を考えるのは、それからだよね"
+        [1]
+         1 string text = "Oh yeah.\\nAfter we warp, we'll have to do a final check for Gnosia infection.\\nI guess we should think about the future after that."
+        [2]
+         1 string text = "嗯，是呢。\\n必须进行转移，对污染是否已解除进行最终检查。\\n在那之后……我们再考虑今后的事吧"
+     [31]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ごめん{0}。\\nまた明日話そう"
+        [1]
+         1 string text = "Sorry, {0}.\\nLet's talk again tomorrow."
+        [2]
+         1 string text = "抱歉了，{0}。\\n我们明天再说吧"
+     [32]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だけど……初めてだな。\\n明日になるのが待ち遠しい、なんて"
+        [1]
+         1 string text = "But, you know... This is a first.\\nActually looking forward to tomorrow like this..."
+        [2]
+         1 string text = "但是……要静静等待明天的到来……\\n这还是头一次呢"
+     [33]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "昨夜、グノーシアの襲撃によって\\n"
+        [1]
+         1 string text = "Last night, after being attacked by the Gnosia,\\n"
+        [2]
+         1 string text = "昨晚，由于古诺希亚的袭击，\\n"
+     [34]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "が消滅しました。"
+        [1]
+         1 string text = " disappeared."
+        [2]
+         1 string text = "消失了。"
+     [35]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "空間転移完了時にグノーシア反応を検出いたしました。\\n乗員の皆様は上申された手続きに従い、グノーシア汚染者を排除して下さい"
+        [1]
+         1 string text = "Gnosia presence was detected upon completion of warp.\\nPlease find and remove any crew member infected by Gnosia,\\nas per anti-Gnosia procedural guidelines."
+        [2]
+         1 string text = "空间转移完成时检测到古诺希亚反应。\\n请各位乘客按照申报的程序，排除古诺希亚污染者"
+     [36]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "何故だ！？\\nグノーシアは、もういないのに……"
+        [1]
+         1 string text = "What?! But why?!\\nThere were no more Gnosia..."
+        [2]
+         1 string text = "为什么！？\\n古诺希亚，明明已经没有了……"
+     [37]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [38]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……ククルシカ？\\nククルシカは、今もコールドスリープしているはず――"
+        [1]
+         1 string text = "Kukrushka...?\\nKukrushka is supposed to be in cold sleep..."
+        [2]
+         1 string text = "……库库西卡？\\n库库西卡现在应该在冷冻睡眠才对——"
+     [39]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……"
+        [1]
+         1 string text = "..."
+        [2]
+         1 string text = "……"
+     [40]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結果を表示します"
+        [1]
+         1 string text = "Results will be displayed."
+        [2]
+         1 string text = "下面显示结果"
+     [41]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}日目"
+        [1]
+         1 string text = "Day {0}"
+        [2]
+         1 string text = "第{0}天"
+     [42]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアにより、{0}が消失した"
+        [1]
+         1 string text = "{0} was eliminated by the Gnosia."
+        [2]
+         1 string text = "由于古诺希亚的袭击，{0}消失了"
+  [4]
+   0 Sheet sheets
+    1 string name = "Kukul5"
+    1 Array list (106 items)
+     0 int size = 106
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "導入前ロード"
+        [1]
+         1 string text = "Scenario Preload"
+        [2]
+         1 string text = "导入前读取"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "セツと情報を交換しました。\\n今回のセツは『{0}』です"
+        [1]
+         1 string text = "You exchanged info with Setsu.\\nThis time, Setsu is \\"{0}\\"."
+        [2]
+         1 string text = "和塞思交换了情报。\\n这次塞思是“{0}”"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "私は{0}だ"
+        [1]
+         1 string text = "I'm {0}."
+        [2]
+         1 string text = "我是{0}"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "状況説明"
+        [1]
+         1 string text = "Explain Situation"
+        [2]
+         1 string text = "情况说明"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――そうか。あの時の、私。\\n消されてしまったのか……"
+        [1]
+         1 string text = "Oh... So I...\\nI had been eliminated..."
+        [2]
+         1 string text = "——这样啊。那个时候……\\n我消失了吗……"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だけど……妙な話だね。\\nククルシカは、確かにコールドスリープしていたのに"
+        [1]
+         1 string text = "But... it's so strange.\\nKukrushka was supposed to have been in cold sleep."
+        [2]
+         1 string text = "但是……这可真奇怪啊，\\n明明库库西卡确实是冷冻睡眠了啊"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "それに、船内も一通り調べたんだけどな。\\n……いや、ちょっと待って"
+        [1]
+         1 string text = "And I checked the entirety of the ship.\\nNo, wait..."
+        [2]
+         1 string text = "而且，我还调查了一遍舰内。\\n……不对，等一下"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――格納庫。\\nあの時、格納庫の積み荷は見なかったんだ"
+        [1]
+         1 string text = "The hangar.\\nI hadn't checked the cargo in the hangar."
+        [2]
+         1 string text = "——仓库。\\n那个时候，我看到了仓库里堆积的货物"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "積み荷を確認するには、船長であるジョナスの許可が必要だと、そうＬｅＶｉに言われてね。\\nだけど……うん。やはり、調べてみる必要がありそうだ"
+        [1]
+         1 string text = "LeVi said that I needed Jonas's permission, as captain, to check the cargo.\\nBut... I really should check it out."
+        [2]
+         1 string text = "ＬｅＶｉ跟我说想要确认货物，需要身为船长的乔纳斯许可。\\n但是……嗯。看来果然还是有调查一下的必要呢"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "とはいえ、今回は無理かな。\\nジョナスがいなくては話にならないだろう"
+        [1]
+         1 string text = "But I guess that's not going to work this time.\\nWithout Jonas here, there's nothing I can do."
+        [2]
+         1 string text = "虽说如此，但这次估计是不行了。\\n乔纳斯不在的话就没有办法吧"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "とはいえ、今回は無理かな。\\nククルシカがいなくては、あまり意味が無さそうだ"
+        [1]
+         1 string text = "But I guess that's not going to work this time.\\nWithout Kukrushka here, there's nothing I can do."
+        [2]
+         1 string text = "虽说如此，但这次估计是不行了。\\n库库西卡不在的话，感觉没什么意义"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "次以降、ククルシカとジョナスがいるループで。\\n格納庫で合流しようか"
+        [1]
+         1 string text = "Next time, when both Kukrushka and Jonas are present in the loop.\\nLet's meet up in the hangar."
+        [2]
+         1 string text = "等之后乔纳斯和库库西卡都在的轮回，\\n我们到仓库碰头吧"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "よし、夜になったら格納庫で落ち合おう。\\nククルシカの謎を解く手掛かりが、何かあるかもしれない"
+        [1]
+         1 string text = "OK, let's meet up in the hangar tonight.\\nWe may find something that helps us solve the mystery of Kukrushka."
+        [2]
+         1 string text = "好，等到晚上咱们就在仓库碰头吧。\\n或许能找到什么解开库库西卡谜团的线索"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "状況説明"
+        [1]
+         1 string text = "Explain Situation"
+        [2]
+         1 string text = "情况说明"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――今回こそは、格納庫を調べたいな。\\n正直、他では手詰まり気味なんだ"
+        [1]
+         1 string text = "This time, I want to check the hangar.\\nHonestly, I don't know what else we can do."
+        [2]
+         1 string text = "——真希望这次能成功调查仓库呢。\\n老实说，感觉其他线索都已经走死了"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "消えたはずのククルシカが、また現れた原因。\\nそれが格納庫にあるかもしれないからね"
+        [1]
+         1 string text = "Kukrushka was supposed to have disappeared, so why is she back?\\nThere may be something in the hangar to help us figure it out."
+        [2]
+         1 string text = "本该出局的库库西卡却再度现身了。\\n其原因或许就在仓库中"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "とはいえ、今回は無理かな。\\nジョナスがいなくては話にならないだろう"
+        [1]
+         1 string text = "But I guess that's not going to work this time.\\nWithout Jonas here, there's nothing I can do."
+        [2]
+         1 string text = "虽说如此，但这次估计是不行了。\\n乔纳斯不在的话就没有办法吧"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "とはいえ、今回は無理かな。\\nククルシカがいなくては、あまり意味が無さそうだ"
+        [1]
+         1 string text = "But I guess that's not going to work this time.\\nWithout Kukrushka here, there's nothing I can do."
+        [2]
+         1 string text = "虽说如此，但这次估计是不行了。\\n库库西卡不在的话，感觉没什么意义"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "次以降、ククルシカとジョナスがいるループで。\\n格納庫で合流しようか"
+        [1]
+         1 string text = "Next time, when both Kukrushka and Jonas are present in the loop.\\nLet's meet up in the hangar."
+        [2]
+         1 string text = "等之后乔纳斯和库库西卡都在的轮回，\\n我们到仓库碰头吧"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……とはいえ、今回は無理だね。\\n私がグノーシア汚染されている以上、手が無いんだ"
+        [1]
+         1 string text = "But I guess that's not going to work this time...\\nAs long as I'm infected, there's nothing we can do."
+        [2]
+         1 string text = "……虽说如此，这次是不行了呢。\\n既然我被古诺希亚污染了，那也就没办法了"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……とはいえ、今回は無理だね。\\n{0}がグノーシア汚染されている以上、手が無いんだ"
+        [1]
+         1 string text = "But I guess that's not going to work this time...\\nAs long as you're infected, there's nothing we can do."
+        [2]
+         1 string text = "……虽说如此，这次是不行了呢。\\n既然你被古诺希亚污染了，那也就没办法了"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "次以降、{0}と私が汚染されていないループで。\\n格納庫で合流しよう"
+        [1]
+         1 string text = "Next time, when neither you nor I are infected...\\nLet's meet up in the hangar."
+        [2]
+         1 string text = "等之后我们都没被污染的轮回，\\n我们到仓库碰头吧"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "目標はジョナス、および全ての敵の排除。\\n頑張ろうね、{0}"
+        [1]
+         1 string text = "Our goal is to get rid of Jonas, and any enemies.\\nWe can do this, {0}."
+        [2]
+         1 string text = "目标是排除乔纳斯以及所有敌人。\\n加油吧"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "まず第一目標として、ジョナスの排除。\\nそれを達成できたら、一緒に格納庫に行こう"
+        [1]
+         1 string text = "Our first goal is to get rid of Jonas.\\nOnce we manage that, then let's go to the hangar together."
+        [2]
+         1 string text = "首先作为第一目标，要排除乔纳斯。\\n如果能成功的话，我们就一起去仓库吧"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "夜になったら、一緒に格納庫に行ってみよう。\\nまずはそこから、かな"
+        [1]
+         1 string text = "Tonight, let's go to the hangar together.\\nWe'll start there."
+        [2]
+         1 string text = "等到了晚上，我们一起去仓库看看吧。\\n首先就从那里开始"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "断る"
+        [1]
+         1 string text = "No."
+        [2]
+         1 string text = "我拒绝"
+     [28]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "何故？\\n私たちはただ、積み荷を見せてほしいだけ――"
+        [1]
+         1 string text = "Why not?\\nWe just want you to let us see the cargo..."
+        [2]
+         1 string text = "为什么？\\n我们只是想看看堆积的货物——"
+     [29]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "聖域なのだよ、ここは。\\nこのジョナスが人生の内に出会った美、至上の品々を納めた祈りの間"
+        [1]
+         1 string text = "This place is consecrated ground!\\nAll the most beautiful artifacts that I, JONAS! have collected are stored here."
+        [2]
+         1 string text = "那里是圣域啊。\\n是收纳了我乔纳斯人生中所遇到的至美之物的收藏间"
+     [30]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "私の目が黒い内は、土足で踏み荒らす真似は許さんよ。\\n決して、な"
+        [1]
+         1 string text = "As I long as there is life in my pants, YOU. SHALL. NOT. PASS!\\nLike, ever."
+        [2]
+         1 string text = "我可不允许你们趁我不注意亵渎我的净土哦。\\n决不允许"
+     [31]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（……全く話が通じそうにないね。\\n　どうする？）"
+        [1]
+         1 string text = "(This isn't going to work...\\nWhat should we do?)"
+        [2]
+         1 string text = "（……完全不肯答应呢。\\n　怎么办？）"
+     [32]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "引こう"
+        [1]
+         1 string text = "Back down"
+        [2]
+         1 string text = "暂且放弃吧"
+     [33]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ここは一度引こう、とセツに言った"
+        [1]
+         1 string text = "You told Setsu that you should just back down for now."
+        [2]
+         1 string text = "跟塞思说：现在暂且先放弃吧"
+     [34]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……そうだね。\\nこのままではらちが明かないだろうし"
+        [1]
+         1 string text = "Yeah...\\nThis isn't going anywhere at the moment anyway."
+        [2]
+         1 string text = "……是呢。\\n这样下去也不是个办法"
+     [35]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "殺そう"
+        [1]
+         1 string text = "Kill him"
+        [2]
+         1 string text = "杀了他吧"
+     [36]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジョナスを殺そう、とセツに言った"
+        [1]
+         1 string text = "You told Setsu that you should kill Jonas."
+        [2]
+         1 string text = "跟塞思说：杀了乔纳斯吧"
+     [37]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "えぇ……？\\nそれは、うーん……どうなんだろう？"
+        [1]
+         1 string text = "Huh...?\\nThat's, uh... I don't know about that."
+        [2]
+         1 string text = "唉唉……？\\n这个……怎么说呢？"
+     [38]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あっ、ちょっと待って！　落ち着いて{0}！\\n出よう、いったん出よう！"
+        [1]
+         1 string text = "Ah, wait a second! I know! OK, calm down, {0}!\\nLet's go! Come on, we're leaving!"
+        [2]
+         1 string text = "啊，稍等一下！　冷静点{0}！\\n我们先出去下吧！"
+     [39]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [40]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "用件はそれだけかな？\\nフ、次はもっと愉快な話を頼むよ"
+        [1]
+         1 string text = "So is that all?\\nHeh, I hope you'll present yourselves more pleasantly next time."
+        [2]
+         1 string text = "要说的就那么多了吗？\\n呵，下次麻烦说点更愉快的话题"
+     [41]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……ふう。\\nジョナスの目が黒いうちは、か"
+        [1]
+         1 string text = "Hah...\\nAs long as there is \\"life in his pants,\\" whatever that means..."
+        [2]
+         1 string text = "……呼。\\n趁乔纳斯不注意吗"
+     [42]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だったら――うん。\\n決めたよ。私は、ジョナスを排除する"
+        [1]
+         1 string text = "Well, in that case...\\nOK, it's settled. Tonight, I'm going to eliminate Jonas."
+        [2]
+         1 string text = "那样的话……嗯。\\n决定了。我，要排除乔纳斯"
+     [43]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ふふ……。\\n自分の目的のために、他者を犠牲にする。\\n私はそれを、恐れていたはずなのにね"
+        [1]
+         1 string text = "Hehe...\\nSacrificing others for your own goals...\\nI used to be afraid to do things like that."
+        [2]
+         1 string text = "呵呵……\\n为了自己的目的而牺牲他人。\\n我本来明明应该害怕这样做才对的"
+     [44]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "こうして、ループを繰り返していく内に。\\nいずれ、私は……"
+        [1]
+         1 string text = "But as I've gone through the loop again and again...\\nAt some point, I..."
+        [2]
+         1 string text = "像这样，不断重复着轮回。\\n不知不觉，我也……"
+     [45]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "やめよう。\\nとにかく私は、ジョナスを仮想敵として動くよ。\\nでも、{0}にそれを強制するつもりは無いからね"
+        [1]
+         1 string text = "No, I don't want to think about it.\\nOK, I'm going to have to consider Jonas an enemy.\\nBut {0}, I won't force you to do the same."
+        [2]
+         1 string text = "不说了。\\n总之我就把乔纳斯当成假想敌来行动。\\n不过，我也不打算强迫你"
+     [46]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "フリー会話"
+        [1]
+         1 string text = "Free talk"
+        [2]
+         1 string text = "自由对话"
+     [47]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジョナスは、敵に回すと意外と厄介なんだ。\\n気を引き締めていこう、{0}"
+        [1]
+         1 string text = "Jonas can actually be pretty tough to go up against.\\nWe're going to have to really buckle down, {0}."
+        [2]
+         1 string text = "乔纳斯作为敌人，意外地很难对付。\\n小心点上吧，{0}"
+     [48]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "これで後は……\\n一緒に勝ち残れば、格納庫を調べられる。\\nあと一息だね、{0}"
+        [1]
+         1 string text = "And now...\\nIf we manage to make it through this together, we can go check out the hangar.\\nWe're almost there, {0}."
+        [2]
+         1 string text = "这样一来之后就是……\\n如果我们能一起活到最后，就可以去调查仓库了。\\n就差一点了，{0}"
+     [49]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}と一緒に戦えるのは嬉しいよ。\\nがんばろう、ね？"
+        [1]
+         1 string text = "{0}, I'm glad we're able to fight together like this.\\nLet's make it out of this alive, OK?"
+        [2]
+         1 string text = "能跟你一起战斗真开心。\\n加油吧"
+     [50]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [51]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [52]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ここの積み荷を調べてみよう。\\nククルシカについて、何か分かるかもしれない"
+        [1]
+         1 string text = "Let's check the cargo here.\\nWe may learn something about Kukrushka."
+        [2]
+         1 string text = "调查一下这里的货物吧。\\n或许能了解到一些库库西卡的情况"
+     [53]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}様。\\n申し訳ございませんが、これらの収納品はお見せできかねます"
+        [1]
+         1 string text = "{0}.\\nI'm sorry, but I'm afraid I can't show you this cargo."
+        [2]
+         1 string text = "{0}阁下。\\n很抱歉，我恐怕不能给您看这里收纳的货物"
+     [54]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "収納品は全て、ジョナス様の最高権限によりロックされております。\\nジョナス様にしか、解除することはできません"
+        [1]
+         1 string text = "All of the cargo has been locked on Jonas's authority.\\nOnly Jonas is able to unlock it."
+        [2]
+         1 string text = "货物都已经被乔纳斯阁下以最高权限锁定。\\n只有乔纳斯阁下才能够解锁"
+     [55]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……粘ってみたが、ＬｅＶｉの許可は得られなかった。\\nセツが一緒にいれば、何かできるかもしれないが……"
+        [1]
+         1 string text = "LeVi absolutely refuses to give permission.\\nIf Setsu were here, maybe something could be done about it..."
+        [2]
+         1 string text = "……我坚持了一阵子，可ＬｅＶｉ还是不肯给我许可。\\n如果和塞思一起的话，说不定能有些办法吧……"
+     [56]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [57]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [58]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――さて。\\nこのまま積み荷を調べたいところだけれど……"
+        [1]
+         1 string text = "OK...\\nI'd like to go ahead and check the cargo, but..."
+        [2]
+         1 string text = "虽然很想就这样开始调查货物……"
+     [59]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "セツ様、{0}様。\\n申し訳ございませんが、これらの収納品はお見せできかねます"
+        [1]
+         1 string text = "Setsu, {0}.\\nI'm sorry, but I'm afraid I can't show you this cargo."
+        [2]
+         1 string text = "塞思阁下，{0}阁下。\\n很抱歉，我恐怕不能给两位看这里收纳的货物"
+     [60]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "収納品は全て、ジョナス様の最高権限によりロックされております。\\nジョナス様にしか、解除することはできません"
+        [1]
+         1 string text = "All of the cargo has been locked on Jonas's authority.\\nOnly Jonas is able to unlock it."
+        [2]
+         1 string text = "货物都已经被乔纳斯阁下以最高权限锁定。\\n只有乔纳斯阁下才能够解锁"
+     [61]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジョナスはもう居ないよ、ＬｅＶｉ"
+        [1]
+         1 string text = "Jonas is gone, LeVi."
+        [2]
+         1 string text = "乔纳斯已经不在了哦，ＬｅＶｉ"
+     [62]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "はい。ですが命令は有効ですから……"
+        [1]
+         1 string text = "Yes. However, the order is still in effect..."
+        [2]
+         1 string text = "是。但他的命令还是有效的……"
+     [63]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "聞いて、ＬｅＶｉ。\\n私は連邦軍第９２８管区、対乙種防衛班所属、セツ中尉"
+        [1]
+         1 string text = "Listen, LeVi.\\nI am Lieutenant Setsu of the Federal Army 928th Division Class B Defense Force."
+        [2]
+         1 string text = "听我说，ＬｅＶｉ。\\n我是联邦军第９２８管辖区，对乙种防卫班的塞思中尉"
+     [64]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "非常時には、星間航行船の貨物に対する調査権限を発動できる。\\nそして、今、この状況こそが非常時なんだ"
+        [1]
+         1 string text = "In emergencies, I have the authority to examine interstellar spacecraft cargo.\\nAnd we are currently in an emergency situation."
+        [2]
+         1 string text = "在非常时期，拥有对星际飞船的货物进行调查的权限。\\n而现在这个状况正是非常时期"
+     [65]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……ですが、今はネットワークが遮断されておりますので、セツ様の身元を照会できかねます。\\nわたしの一存では……"
+        [1]
+         1 string text = "However, I am currently cut off from the network,\\nthus rendering verification of your credentials impossible.\\nI am unable to..."
+        [2]
+         1 string text = "……但是，现在网络已经被屏蔽了，我无法比对塞思阁下的身份。\\n光靠我自己的判断……"
+     [66]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシア"
+        [1]
+         1 string text = "Gnosia"
+        [2]
+         1 string text = "古诺希亚"
+     [67]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……確かに、ね。\\nわかったよ。ＬｅＶｉ、有り難う"
+        [1]
+         1 string text = "OK, you're right...\\nI understand, LeVi. Thank you."
+        [2]
+         1 string text = "……的确呢。\\n我明白了。ＬｅＶｉ，打扰了"
+     [68]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（今回は、無理かもしれない。\\n　私がグノーシア汚染されている以上、手が無いんだ）"
+        [1]
+         1 string text = "(I guess it's not going to work this time...\\nAs long as I'm infected, there's nothing we can do.)"
+        [2]
+         1 string text = "（这次估计是不行了。\\n　既然我被古诺希亚污染了，那就没办法了）"
+     [69]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（今回は、無理かもしれない。\\n　{0}がグノーシア汚染されている以上、手が無いんだ）"
+        [1]
+         1 string text = "(I guess it's not going to work this time...\\nAs long as you're infected, there's nothing we can do.)"
+        [2]
+         1 string text = "（这次估计是不行了。\\n　既然你被古诺希亚污染了，那就没办法了）"
+     [70]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（次以降のループで。\\n　{0}と私が汚染されていない時に、またここに来てみよう）"
+        [1]
+         1 string text = "(Next time, when neither you nor I are infected...\\nLet's come and try again.)"
+        [2]
+         1 string text = "（等之后的轮回。\\n　我们两个都没被污染的时候，再到这儿来吧）"
+     [71]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：セツ"
+        [1]
+         1 string text = "Crew Member Data Update: Setsu"
+        [2]
+         1 string text = "乘客信息更新：塞思"
+     [72]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシア"
+        [1]
+         1 string text = "Gnosia"
+        [2]
+         1 string text = "古诺希亚"
+     [73]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だったら、まずグノーシア汚染を解消しよう。\\nその後ならばネットワークも回復する。問題は無いだろう？"
+        [1]
+         1 string text = "In that case, first we'll get rid of any Gnosia infectees.\\nAfter that, the network should reconnect. That will work, right?"
+        [2]
+         1 string text = "那样的话，首先去解除古诺希亚污染吧。\\n  在那之后网络就会恢复。没问题吧？"
+     [74]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "はい、承知いたしました"
+        [1]
+         1 string text = "Yes, that will work."
+        [2]
+         1 string text = "是，我明白了"
+     [75]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……この辺りが落とし所かな。\\nだけどこれで、やるべきことが明確になったね"
+        [1]
+         1 string text = "This is where things get tricky...\\nBut at least now we now exactly what we need to do."
+        [2]
+         1 string text = "……现在只能互相让步了。\\n但这样一来，该做的事就已经明确了"
+     [76]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "どうなったの？"
+        [1]
+         1 string text = "What's going on?"
+        [2]
+         1 string text = "怎么办？"
+     [77]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "自分は何をすればいいのか、と聞いた"
+        [1]
+         1 string text = "You asked what you need to do."
+        [2]
+         1 string text = "询问说：自己该做些什么才好"
+     [78]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ふふ、結局いつもと同じだよ。\\n敵――グノーシア汚染者を見つけだして、排除していこう"
+        [1]
+         1 string text = "Hehe, same as always, it turns out.\\nWe have to weed out our enemies - the Gnosia infectees - and eliminate them."
+        [2]
+         1 string text = "呵呵，说到底和往常一样啦。\\n只要找出敌人——古诺希亚污染者，将其排除就行了"
+     [79]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "続き"
+        [1]
+         1 string text = "Continue"
+        [2]
+         1 string text = "继续"
+     [80]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシア汚染者の発見、排除。\\nふふ、結局いつもと同じだけどね"
+        [1]
+         1 string text = "Find and eliminate any Gnosia infectees.\\nHehe, same as always, it turns out."
+        [2]
+         1 string text = "发现并排除古诺希亚污染者。\\n呵呵，结果和往常没什么区别呢"
+     [81]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だけど、最後に私が残っていないと、ここの調査はできないだろう。\\n{0}には負担をかけるかもしれないな……"
+        [1]
+         1 string text = "But we won't be able to check the cargo if I don't survive till the end.\\nThis may make things difficult for you, {0}..."
+        [2]
+         1 string text = "但是，我如果没有留到最后的话，也没法调查这里了吧。\\n这或许会给你增加一些负担吧……"
+     [82]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "すまない。でも……\\n一緒に戦ってくれると、嬉しい"
+        [1]
+         1 string text = "I'm sorry. But...\\nI hope you'll fight together with me."
+        [2]
+         1 string text = "抱歉了。但是……\\n如果你能和我一起战斗，我会很开心的"
+     [83]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：セツ"
+        [1]
+         1 string text = "Crew Member Data Update: Setsu"
+        [2]
+         1 string text = "乘客信息更新：塞思"
+     [84]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "勝利イベント"
+        [1]
+         1 string text = "Win"
+        [2]
+         1 string text = "获胜事件"
+     [85]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "格納庫"
+        [1]
+         1 string text = "Hangar"
+        [2]
+         1 string text = "仓库"
+     [86]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "全てのグノーシアがコールドスリープしました"
+        [1]
+         1 string text = "All Gnosia have been put into cold sleep."
+        [2]
+         1 string text = "所有古诺希亚都已进入冷冻睡眠"
+     [87]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "さて、調べるとしようか。\\nＬｅＶｉ、いいね？"
+        [1]
+         1 string text = "Alright, let's get to the examination.\\nYou're fine with that, right, LeVi?"
+        [2]
+         1 string text = "那么，来调查吧。\\nＬｅＶｉ，可以吧？"
+     [88]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "はい、収納品のご確認ですね。\\nロックは全て解除してあります"
+        [1]
+         1 string text = "Yes, I can now allow examination of the cargo.\\nAll locks have been unlocked."
+        [2]
+         1 string text = "是，要确认货物是吧。\\n我已经完全解除了锁定"
+     [89]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "よし……この宇宙が侵食される前に、調べてしまおう。\\n{0}はそっちの方をお願い"
+        [1]
+         1 string text = "Alright... Let's check the cargo before this universe starts to corrode away.\\n{0}, you check the ones over there."
+        [2]
+         1 string text = "好……在这个宇宙被侵蚀之前，快点调查吧。\\n{0}，麻烦你去调查那边"
+     [90]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "よし、それじゃ始めよう。\\n{0}はそっちの方をお願い"
+        [1]
+         1 string text = "OK, let's get started.\\n{0}, you check the ones over there."
+        [2]
+         1 string text = "好，那么就开始吧。\\n{0}，麻烦你去调查那边"
+     [91]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "コンテナに詰まっているのは、高価そうな酒、絵画、彫像などだ"
+        [1]
+         1 string text = "The containers are filled with expensive-looking alcohol,\\npaintings, statues, etc."
+        [2]
+         1 string text = "集装箱里装着的，是看上去很名贵的酒、画作、以及雕像等等"
+     [92]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "得体の知れない機械類も多い。\\nゲーム機や玩具だろうか？"
+        [1]
+         1 string text = "There are also many mysterious pieces of machinery.\\nGame consoles and toys, perhaps?"
+        [2]
+         1 string text = "也有很多不知是什么的机器。\\n可能是游戏机和玩具一类的吧？"
+     [93]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "うわっ……！\\nい、いや、何でもないから"
+        [1]
+         1 string text = "Waah...!\\nN-no, it's nothing..."
+        [2]
+         1 string text = "呜哇……！\\n呃、呃不……没什么"
+     [94]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "コンテナをひとつずつ調べていく。\\nセツも、時おり「何コレ……」「信じられない」などと言いながらも手は止めず、そして……"
+        [1]
+         1 string text = "You work your way through, checking one container at a time.\\nYou sometimes hear Setsu saying \\"What IS this...?\\" and \\"Oh my god...\\"\\nas you both continue to check the containers. And then..."
+        [2]
+         1 string text = "我们一个个地调查集装箱，\\n塞思偶尔会喊一句“这什么鬼啊……”，“真不敢相信”，但还是没停下手，最后……"
+     [95]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "――{0}、これを見て"
+        [1]
+         1 string text = "{0}... Look at this."
+        [2]
+         1 string text = "——{0}，看看这个"
+     [96]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ふたつ並んだコンテナのうち、片方は開いている。\\nこの中に入っていたのは……"
+        [1]
+         1 string text = "Two containers are lined up, with one of them, open.\\nAnd inside the container is..."
+        [2]
+         1 string text = "有两个并排放着的收纳箱，其中一个敞开着。\\n在这里面装着的是……"
+     [97]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……。\\nいい？　開けるよ？"
+        [1]
+         1 string text = "...\\nReady? I'm gonna open it."
+        [2]
+         1 string text = "……\\n我要打开了哦？"
+     [98]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "……ククルシカ、だ。\\n生きてはいないようだが……"
+        [1]
+         1 string text = "It's Kukrushka...\\nShe doesn't seem to be alive..."
+        [2]
+         1 string text = "……里面是……库库西卡。\\n看上去并不像活着的样子……"
+     [99]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "自律型ドール、か。\\n人の手で造られて、好事家の間で取引される人形"
+        [1]
+         1 string text = "She's an automated doll.\\nA manmade doll, traded and sold among dilettantes and collectors."
+        [2]
+         1 string text = "自动人偶吗……\\n收藏者暗地里交易着的，人工制造的人偶"
+     [100]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカが……人形？"
+        [1]
+         1 string text = "So Kukrushka is... a doll?"
+        [2]
+         1 string text = "库库西卡是……人偶？"
+     [101]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "なるほど……そういうことだったのか"
+        [1]
+         1 string text = "I see... So that's what was going on."
+        [2]
+         1 string text = "原来如此……是这样啊"
+     [102]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "これでひとつ、謎が解けたね。\\n消えたはずのククルシカが、また現れる理由"
+        [1]
+         1 string text = "We've solved one mystery, at least.\\nWe know why Kukrushka, supposedly having disappeared,\\n\\"came back\\"."
+        [2]
+         1 string text = "这样一来就解开一个谜团了。\\n本该消失的库库西卡会再度出现的理由"
+     [103]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカは――元々ニ体あったんだ"
+        [1]
+         1 string text = "There were originally two \\"Kukrushkas\\"..."
+        [2]
+         1 string text = "库库西卡——原本就有两个"
+     [104]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員データ更新：ククルシカ"
+        [1]
+         1 string text = "Crew Member Data Update: Kukrushka"
+        [2]
+         1 string text = "乘客信息更新：库库西卡"
+     [105]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結果を表示します"
+        [1]
+         1 string text = "Results will be displayed."
+        [2]
+         1 string text = "下面显示结果"
+  [5]
+   0 Sheet sheets
+    1 string name = "Kukul6"
+    1 Array list (13 items)
+     0 int size = 13
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Register conversation"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话登录"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（お願い、助けて……と。\\n　ククルシカが必死に訴えかけてくる）"
+        [1]
+         1 string text = "(Please, help me...\\nKukrushka begs desperately.)"
+        [2]
+         1 string text = "（库库西卡拼命向我诉说：\\n　求你了，救救我……）"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あっ、{0}。気をつけろよな。\\nククルシカにダマされんなよ？"
+        [1]
+         1 string text = "Ah, {0}. Careful there.\\nDon't let Kukrushka fool you, OK?"
+        [2]
+         1 string text = "啊，{0}。小心点哦。\\n别被库库西卡骗了哦"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（コメットが、私を責めるの……と。\\n　辛そうな様子だ）"
+        [1]
+         1 string text = "(Comet is tormenting me... she seems to say.\\nShe looks to be in extreme pain.)"
+        [2]
+         1 string text = "（库库西卡一副很伤心的样子，仿佛在说：\\n　柯梅特攻击人家）"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "そりゃ責めるだろ。\\nだってククルシカが――"
+        [1]
+         1 string text = "Of course I'm \\"tormenting\\" her.\\nI mean, Kukrushka is..."
+        [2]
+         1 string text = "那当然要攻击你啊。\\n因为你是——"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（お願いコメット、許して……と。\\n　ひどく哀しげに目を伏せている……）"
+        [1]
+         1 string text = "(Please Comet, stop...\\nKukrushka's eyes show an extreme sadness...)"
+        [2]
+         1 string text = "（库库西卡极为伤心地低下头，在说：\\n　求你了柯梅特，饶了我吧……）"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "う……ん、そりゃまあ……\\nククルシカがアヤシイのも、僕の気のせいかもしれないけどさ……"
+        [1]
+         1 string text = "Well... I mean, you know...\\nIt may be my fault that Kukrushka seems so suspicious, but still..."
+        [2]
+         1 string text = "唔……这……\\n觉得库库西卡可疑，或许只是我的错觉吧……"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ククク、全く単純だな。この愚か者が……と。\\n　ククルシカが伝えて、いる……のか？　本当に？）"
+        [1]
+         1 string text = "(Hehehe, what a simple idiot...\\nKukrushka... seems to be saying... But really...?)"
+        [2]
+         1 string text = "（“呵呵呵，真是单纯啊，这个蠢货……”\\n　哎，库库西卡是在说这个吗？……真是这样？）"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あああーーーっ！\\nバカにした！　今僕のことバカにしただろ！"
+        [1]
+         1 string text = "Aaaaah!\\nYou're laughing at me! You're making fun of me, aren't you?!"
+        [2]
+         1 string text = "啊啊啊———！\\n你居然戏弄我！　你刚刚是在戏弄我吧！"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "やっぱ犯人はククルシカだろ！\\n返せよ僕のデブリチョコ！"
+        [1]
+         1 string text = "I KNEW it was you who took it!\\nGimme back my space debris chocolates!"
+        [2]
+         1 string text = "果然犯人就是库库西卡吧！\\n把我的同情还给我啊！"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "スキル『哀しむ』取得"
+        [1]
+         1 string text = "Skill \\"Regret\\" acquired"
+        [2]
+         1 string text = "获得技能“装可怜”"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "スキル『哀しむ』を取得しました。疑われた時に\\n同情をひいて、皆にかばって貰いやすくします。\\n『かわいげ』の能力値が25必要です"
+        [1]
+         1 string text = "You've acquired the skill \\"Regret\\". When under suspicion, this\\nenables you to draw sympathy, making others more likely to\\nback you up. Requires 25 \\"Charm\\"."
+        [2]
+         1 string text = "获得了技能“装可怜”。被怀疑的时候，\\n通过博取同情，从而变得容易获得大家的袒护。\\n需要“亲和力”达到25"

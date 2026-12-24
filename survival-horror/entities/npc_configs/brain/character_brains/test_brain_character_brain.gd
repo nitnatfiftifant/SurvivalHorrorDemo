@@ -1,0 +1,2 @@
+extends BrainCharacter
+class_name TestBrainCharacter

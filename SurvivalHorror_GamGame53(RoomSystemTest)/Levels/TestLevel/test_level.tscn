@@ -1,0 +1,408 @@
+[gd_scene load_steps=24 format=3 uid="uid://btk4gs84dfi6f"]
+
+[ext_resource type="Material" uid="uid://30tsqhjfb5yc" path="res://Assets/Materials/Prototype/black.tres" id="1_brg3y"]
+[ext_resource type="Script" uid="uid://br7udpfemup4p" path="res://Levels/level.gd" id="1_go2h7"]
+[ext_resource type="PackedScene" uid="uid://bkh5nk6mesr3n" path="res://Entities/Player/player.tscn" id="2_brg3y"]
+[ext_resource type="Material" uid="uid://cmol1kelnpgsj" path="res://Assets/Materials/Prototype/red.tres" id="4_up0yw"]
+[ext_resource type="Script" uid="uid://c580xieqxyebp" path="res://Entities/Objects/Triggers/camera_trigger.gd" id="5_okgj3"]
+[ext_resource type="PackedScene" uid="uid://cg25glq7lgusq" path="res://Entities/Objects/door.tscn" id="5_x0v55"]
+[ext_resource type="Material" uid="uid://bj838ya0e0wtl" path="res://Assets/Materials/Prototype/green.tres" id="6_0ku8u"]
+[ext_resource type="Script" uid="uid://dbogqatwhuils" path="res://Entities/Room/room.gd" id="6_3pk1f"]
+[ext_resource type="PackedScene" uid="uid://2ppy7sbl0lcw" path="res://Entities/Enemy/enemy_spawn.tscn" id="6_x0v55"]
+[ext_resource type="Script" uid="uid://dnj41h84e0yua" path="res://Entities/Objects/Triggers/pivot_camera.gd" id="9_3pk1f"]
+
+[sub_resource type="GDScript" id="GDScript_3pk1f"]
+script/source = "extends Area3D
+
+var target:Player
+
+func _process(delta: float) -> void:
+	if target:
+		if Input.is_action_just_pressed(\"interact\"):
+			var pistol_patrons:PatronItem=load(\"res://Resources/Items/PistolPatronItem.tres\")
+			pistol_patrons = pistol_patrons.duplicate(true)
+			target.inventory.inventory_resource.add_item(pistol_patrons)
+
+func _on_body_entered(body: Node3D) -> void:
+	if body is Player:
+		target = body
+
+func _on_body_exited(body: Node3D) -> void:
+	if body is Player:
+		target = null
+"
+
+[sub_resource type="BoxMesh" id="BoxMesh_0cvxl"]
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_up0yw"]
+data = PackedVector3Array(-0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, -0.5, 0.5, -0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, 0.5, -0.5, 0.5, 0.5, 0.5, 0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, 0.5, 0.5, -0.5, 0.5, -0.5, -0.5, -0.5, 0.5, -0.5, 0.5, 0.5, -0.5, -0.5, -0.5, -0.5, -0.5)
+
+[sub_resource type="GDScript" id="GDScript_0cvxl"]
+script/source = "extends Area3D
+
+var timer:Timer
+
+var targets:Array[Entiti]
+
+func _ready() -> void:
+	timer = Timer.new()
+	timer.wait_time = 0.5
+	timer.autostart = false
+	timer.one_shot = false
+	timer.timeout.connect(course_damage)
+	add_child(timer)
+
+func course_damage():
+	if targets.is_empty() == false:
+		print(targets)
+		for i in targets:
+			i.health_manager.take_damage(10)
+
+func _on_body_entered(body: Node3D) -> void:
+	if body is Entiti:
+		targets.append(body)
+		if timer.is_stopped():
+			timer.start()
+		#body.health_manager.take_damage(10)
+
+func _on_body_exited(body: Node3D) -> void:
+	if body is Entiti:
+		targets.erase(body)
+"
+
+[sub_resource type="Animation" id="Animation_fcxcq"]
+length = 0.001
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 1
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0),
+"transitions": PackedFloat32Array(1),
+"update": 0,
+"values": [Vector3(-2.7761168, 0.48426914, -2.9811468)]
+}
+
+[sub_resource type="Animation" id="Animation_up0yw"]
+resource_name = "new_animation"
+loop_mode = 2
+tracks/0/type = "value"
+tracks/0/imported = false
+tracks/0/enabled = true
+tracks/0/path = NodePath(".:position")
+tracks/0/interp = 2
+tracks/0/loop_wrap = true
+tracks/0/keys = {
+"times": PackedFloat32Array(0, 1),
+"transitions": PackedFloat32Array(1, 1),
+"update": 0,
+"values": [Vector3(-2.7761168, 0.48426914, -2.9811468), Vector3(-1.1953819, 0.48426914, -2.9811468)]
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_x0v55"]
+_data = {
+&"RESET": SubResource("Animation_fcxcq"),
+&"new_animation": SubResource("Animation_up0yw")
+}
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_brg3y"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_0cvxl"]
+sky_material = SubResource("ProceduralSkyMaterial_brg3y")
+
+[sub_resource type="Environment" id="Environment_up0yw"]
+background_mode = 2
+sky = SubResource("Sky_0cvxl")
+tonemap_mode = 2
+glow_enabled = true
+
+[sub_resource type="NavigationMesh" id="NavigationMesh_fcxcq"]
+vertices = PackedVector3Array(60.75, 0.5, -8.25, 60.75, 0.5, -5.5, 65.5, 0.5, -5.5, 65.5, 0.5, -8.25, 65.5, 0.5, 5.75, 61.75, 0.5, 5.75, 61.75, 0.5, 9.25, 61.25, 0.5, 9.75, 61.5, 0.5, 12.5, 65.5, 0.5, 18.25, 61.75, 0.5, 18.25, 52.75, 0.5, 12.5, 52.75, 0.5, 9.75, 41, 0.5, 8.75, 40, 0.5, 8.5, 40.25, 0.5, 10.25, 41.25, 0.5, 10.75, 42.75, 0.5, 13.75, 41.25, 0.5, 13.75, 44, 0.5, 14, 39.75, 0.5, 10.75, 40, 0.5, 11.5, 41, 0.5, 11.75, 38.25, 0.5, 13.75, 38, 0.5, 11.75, 37.75, 0.5, 14, 44, 0.5, 8.75, 43, 0.5, 8.5, 43.25, 0.5, 10.25, 44.25, 0.5, 10.75, 37.75, 0.5, 8.25, 46.5, 0.5, 8.25, 42.75, 0.5, 10.75, 43, 0.5, 11.5, 46.25, 0.5, 10.25, 45.75, 0.5, 10.75, 46.5, 0.5, 11.5, 38.25, 0.5, 10.75, 43.25, 0.5, 13.25, 39.75, 0.5, 13.75, 40.25, 0.5, 13.25, 44.25, 0.5, 13.75, 44, 0.5, 11.75, 38, 0.5, 8.75, 46.25, 0.5, 11.75, 46, 0.5, 8.5, 93, 0.5, 11.75, 95, 0.5, 11.5, 95, 0.5, 9.75, 91.25, 0.5, 9.75, 91.25, 0.5, 14.5, 93, 0.5, 14.5, 74.25, 0.5, 11.75, 74, 0.5, 10.25, 73.25, 0.5, 10.25, 73.25, 0.5, 14, 79, 0.5, 10.25, 78.25, 0.5, 10.25, 77.75, 0.5, 11.75, 79, 0.5, 14, 45.75, 0.5, 13.75, 46.5, 0.5, 14, 46.25, 0.5, 13.25)
+polygons = [PackedInt32Array(3, 2, 0), PackedInt32Array(0, 2, 1), PackedInt32Array(6, 5, 4), PackedInt32Array(7, 6, 8), PackedInt32Array(8, 6, 4), PackedInt32Array(8, 4, 9), PackedInt32Array(9, 10, 8), PackedInt32Array(12, 7, 11), PackedInt32Array(11, 7, 8), PackedInt32Array(14, 13, 15), PackedInt32Array(15, 13, 16), PackedInt32Array(19, 18, 17), PackedInt32Array(20, 15, 21), PackedInt32Array(21, 15, 16), PackedInt32Array(21, 16, 22), PackedInt32Array(25, 24, 23), PackedInt32Array(27, 26, 28), PackedInt32Array(28, 26, 29), PackedInt32Array(14, 30, 27), PackedInt32Array(27, 30, 31), PackedInt32Array(32, 28, 33), PackedInt32Array(33, 28, 29), PackedInt32Array(32, 33, 16), PackedInt32Array(16, 33, 22), PackedInt32Array(36, 35, 34), PackedInt32Array(25, 30, 24), PackedInt32Array(20, 21, 37), PackedInt32Array(37, 21, 24), PackedInt32Array(19, 17, 38), PackedInt32Array(25, 23, 39), PackedInt32Array(21, 22, 40), PackedInt32Array(40, 22, 18), PackedInt32Array(39, 18, 25), PackedInt32Array(25, 18, 19), PackedInt32Array(18, 39, 40), PackedInt32Array(19, 38, 41), PackedInt32Array(41, 38, 42), PackedInt32Array(30, 14, 43), PackedInt32Array(36, 44, 35), PackedInt32Array(35, 44, 29), PackedInt32Array(29, 44, 42), PackedInt32Array(43, 37, 30), PackedInt32Array(30, 37, 24), PackedInt32Array(29, 42, 33), PackedInt32Array(33, 42, 38), PackedInt32Array(27, 13, 14), PackedInt32Array(45, 26, 31), PackedInt32Array(31, 26, 27), PackedInt32Array(45, 31, 34), PackedInt32Array(34, 31, 36), PackedInt32Array(47, 46, 48), PackedInt32Array(48, 46, 49), PackedInt32Array(51, 50, 46), PackedInt32Array(46, 50, 49), PackedInt32Array(53, 52, 54), PackedInt32Array(54, 52, 55), PackedInt32Array(57, 56, 58), PackedInt32Array(58, 56, 59), PackedInt32Array(52, 58, 55), PackedInt32Array(55, 58, 59), PackedInt32Array(41, 60, 19), PackedInt32Array(19, 60, 61), PackedInt32Array(44, 36, 62), PackedInt32Array(62, 36, 61), PackedInt32Array(61, 60, 62)]
+geometry_parsed_geometry_type = 1
+geometry_collision_mask = 4278190081
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_okgj3"]
+size = Vector2(200, 200)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_0ku8u"]
+data = PackedVector3Array(100, 0, 100, -100, 0, 100, 100, 0, -100, -100, 0, 100, -100, 0, -100, 100, 0, -100)
+
+[node name="TestLevel" type="Node3D"]
+script = ExtResource("1_go2h7")
+
+[node name="TestMechanic" type="Node3D" parent="."]
+
+[node name="AddItemArea3D" type="Area3D" parent="TestMechanic"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3.2238832, 0.48426914, -2.9811468)
+collision_mask = 6
+script = SubResource("GDScript_3pk1f")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestMechanic/AddItemArea3D"]
+material_override = ExtResource("6_0ku8u")
+mesh = SubResource("BoxMesh_0cvxl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestMechanic/AddItemArea3D"]
+shape = SubResource("ConcavePolygonShape3D_up0yw")
+
+[node name="HurtBox" type="Area3D" parent="TestMechanic"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.7761168, 0.48426914, -2.9811468)
+collision_mask = 6
+script = SubResource("GDScript_0cvxl")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="TestMechanic/HurtBox"]
+material_override = ExtResource("4_up0yw")
+mesh = SubResource("BoxMesh_0cvxl")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="TestMechanic/HurtBox"]
+shape = SubResource("ConcavePolygonShape3D_up0yw")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="TestMechanic/HurtBox"]
+libraries = {
+&"": SubResource("AnimationLibrary_x0v55")
+}
+autoplay = "new_animation"
+
+[node name="Environment" type="Node" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Environment"]
+environment = SubResource("Environment_up0yw")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Environment"]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="NavigationRegion3D" type="NavigationRegion3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -26, 0, 0)
+navigation_mesh = SubResource("NavigationMesh_fcxcq")
+
+[node name="Room0" type="Node3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 93, 0, 12)
+script = ExtResource("6_3pk1f")
+is_start_room = true
+
+[node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room0"]
+transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
+projection = 1
+size = 8.0
+script = ExtResource("5_okgj3")
+metadata/_custom_type_script = "uid://c580xieqxyebp"
+
+[node name="DoorStart" parent="NavigationRegion3D/Room0" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2.5, 0, -1.8999996)
+connect_door = NodePath("../../Room1/DoorStart")
+
+[node name="StartRoom" type="CSGCombiner3D" parent="NavigationRegion3D/Room0"]
+material_override = ExtResource("1_brg3y")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room0/StartRoom"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+flip_faces = true
+size = Vector3(5, 4, 6)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/Room0/StartRoom/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 0, 1.5)
+operation = 2
+flip_faces = true
+size = Vector3(2, 4, 3)
+
+[node name="Room1" type="Node3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 76, 0, 11)
+script = ExtResource("6_3pk1f")
+
+[node name="DoorStart" parent="NavigationRegion3D/Room1" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(-4.371138e-08, 0, -1, 0, 1, 0, 1, 0, -4.371138e-08, 2.5, 0, -1.5)
+connect_door = NodePath("../../Room0/DoorStart")
+
+[node name="Door1" parent="NavigationRegion3D/Room1" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -2.7000008, 0, -1.5)
+connect_door = NodePath("../../Room2/Door1")
+
+[node name="EnemySpawn" parent="NavigationRegion3D/Room1" instance=ExtResource("6_x0v55")]
+transform = Transform3D(0.16552967, 0, 0.9862048, 0, 1, 0, -0.9862048, 0, 0.16552967, -0.29999924, 0, 2.3000002)
+
+[node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room1"]
+transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
+projection = 1
+size = 8.0
+script = ExtResource("5_okgj3")
+metadata/_custom_type_script = "uid://c580xieqxyebp"
+
+[node name="Room1" type="CSGCombiner3D" parent="NavigationRegion3D/Room1"]
+material_override = ExtResource("1_brg3y")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room1/Room1"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 1)
+flip_faces = true
+size = Vector3(7, 4, 5)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/Room1/Room1/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2.5)
+operation = 2
+flip_faces = true
+size = Vector3(3, 4, 3)
+
+[node name="Room2" type="Node3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 57, 0, 9)
+script = ExtResource("6_3pk1f")
+metadata/_custom_type_script = "uid://dbogqatwhuils"
+
+[node name="Door1" parent="NavigationRegion3D/Room2" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 6.5999985, 0, 10)
+connect_door = NodePath("../../Room1/Door1")
+
+[node name="Door2" parent="NavigationRegion3D/Room2" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(1, 0, -1.7484555e-07, 0, 1, 0, 1.7484555e-07, 0, 1, -5, 0, 2)
+connect_door = NodePath("../../Room4/Door2")
+
+[node name="Door3" parent="NavigationRegion3D/Room2" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(-2.1855693e-07, 0, -1, 0, 1, 0, 1, 0, -2.1855693e-07, 6.4000015, 0, -3.9)
+connect_door = NodePath("../../Room3/Door3")
+
+[node name="EnemySpawn" parent="NavigationRegion3D/Room2" instance=ExtResource("6_x0v55")]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, -1, 0, 2.1999998)
+
+[node name="PivotCamera" type="Node3D" parent="NavigationRegion3D/Room2"]
+script = ExtResource("9_3pk1f")
+
+[node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room2/PivotCamera"]
+transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
+projection = 1
+size = 8.0
+script = ExtResource("5_okgj3")
+is_move = true
+metadata/_custom_type_script = "uid://c580xieqxyebp"
+
+[node name="Room2" type="CSGCombiner3D" parent="NavigationRegion3D/Room2"]
+material_override = ExtResource("1_brg3y")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room2/Room2"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.5, 2, 3)
+flip_faces = true
+size = Vector3(5, 4, 14)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/Room2/Room2"]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0, 2, 2)
+flip_faces = true
+size = Vector3(4, 4, 10)
+
+[node name="Room3" type="Node3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 63, 0, -7)
+script = ExtResource("6_3pk1f")
+metadata/_custom_type_script = "uid://dbogqatwhuils"
+
+[node name="Door3" parent="NavigationRegion3D/Room3" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(1.3113416e-07, 0, 1, 0, 1, 0, -1, 0, 1.3113416e-07, 1.5999985, 0, 2)
+connect_door = NodePath("../../Room2/Door3")
+
+[node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room3"]
+transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
+projection = 1
+size = 8.0
+script = ExtResource("5_okgj3")
+metadata/_custom_type_script = "uid://c580xieqxyebp"
+
+[node name="EnemySpawn" parent="NavigationRegion3D/Room3" instance=ExtResource("6_x0v55")]
+transform = Transform3D(0.8660253, 0, -0.50000006, 0, 1, 0, 0.50000006, 0, 0.8660253, -1.2000008, 0, 0.5999999)
+
+[node name="Room3" type="CSGCombiner3D" parent="NavigationRegion3D/Room3"]
+material_override = ExtResource("1_brg3y")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room3/Room3"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+flip_faces = true
+size = Vector3(6, 4, 4)
+
+[node name="Room4" type="Node3D" parent="NavigationRegion3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42, 0, 11)
+script = ExtResource("6_3pk1f")
+metadata/_custom_type_script = "uid://dbogqatwhuils"
+
+[node name="Door2" parent="NavigationRegion3D/Room4" node_paths=PackedStringArray("connect_door") instance=ExtResource("5_x0v55")]
+transform = Transform3D(-1, 0, 8.742278e-08, 0, 1, 0, -8.742278e-08, 0, -1, 5, 0, -5.9604645e-08)
+connect_door = NodePath("../../Room2/Door2")
+
+[node name="CameraTrigger" type="Camera3D" parent="NavigationRegion3D/Room4"]
+transform = Transform3D(-1, 6.181724e-08, -6.181724e-08, 0, 0.7071068, 0.7071068, 8.742278e-08, 0.7071068, -0.7071068, 0, 8, -6)
+projection = 1
+size = 8.0
+script = ExtResource("5_okgj3")
+metadata/_custom_type_script = "uid://c580xieqxyebp"
+
+[node name="EnemySpawn" parent="NavigationRegion3D/Room4" instance=ExtResource("6_x0v55")]
+transform = Transform3D(-2.0861626e-07, 0, -1, 0, 1, 0, 1, 0, -2.0861626e-07, -3, 0, 0)
+
+[node name="EnemySpawn2" parent="NavigationRegion3D/Room4" instance=ExtResource("6_x0v55")]
+transform = Transform3D(0.70710665, 0, -0.7071069, 0, 1, 0, 0.7071069, 0, 0.70710665, 1, 0, 3)
+
+[node name="Room4" type="CSGCombiner3D" parent="NavigationRegion3D/Room4"]
+material_override = ExtResource("1_brg3y")
+use_collision = true
+
+[node name="CSGBox3D" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2, 0)
+flip_faces = true
+size = Vector3(10, 4, 7)
+
+[node name="CSGBox3D2" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, -1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="CSGBox3D3" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0, 1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="CSGBox3D4" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, 1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="CSGBox3D5" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0, -1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="CSGBox3D6" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="CSGBox3D7" type="CSGBox3D" parent="NavigationRegion3D/Room4/Room4/CSGBox3D"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 1.5)
+operation = 2
+flip_faces = true
+size = Vector3(1, 4, 1)
+
+[node name="Player" parent="." instance=ExtResource("2_brg3y")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 66.42465, 0, 11.26059)
+
+[node name="MousePlane" type="StaticBody3D" parent="."]
+visible = false
+collision_layer = 2147483648
+collision_mask = 0
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="MousePlane"]
+mesh = SubResource("PlaneMesh_okgj3")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="MousePlane"]
+shape = SubResource("ConcavePolygonShape3D_0ku8u")
+
+[connection signal="body_entered" from="TestMechanic/AddItemArea3D" to="TestMechanic/AddItemArea3D" method="_on_body_entered"]
+[connection signal="body_exited" from="TestMechanic/AddItemArea3D" to="TestMechanic/AddItemArea3D" method="_on_body_exited"]
+[connection signal="body_entered" from="TestMechanic/HurtBox" to="TestMechanic/HurtBox" method="_on_body_entered"]
+[connection signal="body_exited" from="TestMechanic/HurtBox" to="TestMechanic/HurtBox" method="_on_body_exited"]

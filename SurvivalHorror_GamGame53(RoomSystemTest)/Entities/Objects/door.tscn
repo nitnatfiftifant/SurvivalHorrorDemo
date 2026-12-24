@@ -1,0 +1,47 @@
+[gd_scene load_steps=8 format=3 uid="uid://cg25glq7lgusq"]
+
+[ext_resource type="Script" uid="uid://b4e8glsli1c35" path="res://Entities/Objects/door.gd" id="1_31kct"]
+[ext_resource type="Material" uid="uid://i7oblmsyhc4k" path="res://Assets/Materials/Prototype/purple.tres" id="1_a1ieh"]
+[ext_resource type="Material" uid="uid://30tsqhjfb5yc" path="res://Assets/Materials/Prototype/black.tres" id="2_31kct"]
+
+[sub_resource type="BoxMesh" id="BoxMesh_x0v55"]
+size = Vector3(0.335, 1, 1)
+
+[sub_resource type="ConcavePolygonShape3D" id="ConcavePolygonShape3D_fcxcq"]
+data = PackedVector3Array(-0.16749999, 0.5, 0.5, 0.16749999, 0.5, 0.5, -0.16749999, -0.5, 0.5, 0.16749999, 0.5, 0.5, 0.16749999, -0.5, 0.5, -0.16749999, -0.5, 0.5, 0.16749999, 0.5, -0.5, -0.16749999, 0.5, -0.5, 0.16749999, -0.5, -0.5, -0.16749999, 0.5, -0.5, -0.16749999, -0.5, -0.5, 0.16749999, -0.5, -0.5, 0.16749999, 0.5, 0.5, 0.16749999, 0.5, -0.5, 0.16749999, -0.5, 0.5, 0.16749999, 0.5, -0.5, 0.16749999, -0.5, -0.5, 0.16749999, -0.5, 0.5, -0.16749999, 0.5, -0.5, -0.16749999, 0.5, 0.5, -0.16749999, -0.5, -0.5, -0.16749999, 0.5, 0.5, -0.16749999, -0.5, 0.5, -0.16749999, -0.5, -0.5, 0.16749999, 0.5, 0.5, -0.16749999, 0.5, 0.5, 0.16749999, 0.5, -0.5, -0.16749999, 0.5, 0.5, -0.16749999, 0.5, -0.5, 0.16749999, 0.5, -0.5, -0.16749999, -0.5, 0.5, 0.16749999, -0.5, 0.5, -0.16749999, -0.5, -0.5, 0.16749999, -0.5, 0.5, 0.16749999, -0.5, -0.5, -0.16749999, -0.5, -0.5)
+
+[sub_resource type="BoxMesh" id="BoxMesh_up0yw"]
+size = Vector3(0.5, 2, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_go2h7"]
+size = Vector3(0.305, 0.04, 1)
+
+[node name="Door" type="Area3D"]
+collision_mask = 2
+script = ExtResource("1_31kct")
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.40333575, 0.5, 0)
+material_override = ExtResource("1_a1ieh")
+mesh = SubResource("BoxMesh_x0v55")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.40333575, 0.5, 0)
+shape = SubResource("ConcavePolygonShape3D_fcxcq")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.7881393e-07, 1, 0)
+material_override = ExtResource("2_31kct")
+mesh = SubResource("BoxMesh_up0yw")
+skeleton = NodePath("")
+
+[node name="ExitPoint" type="Node3D" parent="."]
+transform = Transform3D(-4.371139e-08, 0, -1, 0, 1, 0, 1, 0, -4.371139e-08, 0.86723346, 0, 0)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="ExitPoint"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -0.5)
+material_override = ExtResource("1_a1ieh")
+mesh = SubResource("BoxMesh_go2h7")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]
+[connection signal="body_exited" from="." to="." method="_on_body_exited"]

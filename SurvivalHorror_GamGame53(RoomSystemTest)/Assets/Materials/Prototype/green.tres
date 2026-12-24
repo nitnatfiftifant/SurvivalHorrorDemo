@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://bj838ya0e0wtl"]
+
+[ext_resource type="Texture2D" uid="uid://bbrfkic5jrd24" path="res://addons/kenney_prototype_textures/green/texture_01.png" id="1_5xj70"]
+
+[resource]
+transparency = 1
+albedo_color = Color(1, 1, 1, 0.3764706)
+albedo_texture = ExtResource("1_5xj70")
+uv1_triplanar = true

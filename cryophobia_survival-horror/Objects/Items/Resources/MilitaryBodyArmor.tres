@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://d3xw5h26c3b5n"]
+
+[sub_resource type="GDScript" id="GDScript_wqx11"]
+script/source = "extends Armor
+"
+
+[resource]
+resource_local_to_scene = true
+script = SubResource("GDScript_wqx11")
+armor_count = 10
+weight = 15
+slot = 1
+name_item = "Military Body Armor"
+description_item = "You won't find a better armor"

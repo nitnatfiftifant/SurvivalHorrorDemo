@@ -1,0 +1,491 @@
+0 MonoBehaviour Base
+ 0 PPtr<GameObject> m_GameObject
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 1 UInt8 m_Enabled = 1
+ 0 PPtr<MonoScript> m_Script
+  0 int m_FileID = 1
+  0 SInt64 m_PathID = 147
+ 1 string m_Name = "ScenarioRERSText"
+ 1 Array sheets (8 items)
+  0 int size = 8
+  [0]
+   0 Sheet sheets
+    1 string name = "RE_ACWin"
+    1 Array list (4 items)
+     0 int size = 4
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reserve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアが乗員の半数以上となり、この船を\\n支配しました"
+        [1]
+         1 string text = "More than half of the crew are now Gnosia,\\nand the ship has been taken over."
+        [2]
+         1 string text = "古诺希亚达到了乘客人数的一半，\\n支配了这艘飞船"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結果を表示します"
+        [1]
+         1 string text = "Results will be displayed."
+        [2]
+         1 string text = "下面显示结果"
+  [1]
+   0 Sheet sheets
+    1 string name = "RE_BugWin"
+    1 Array list (4 items)
+     0 int size = 4
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reserve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了条件を満たしました"
+        [1]
+         1 string text = "Clear conditions have been fulfilled."
+        [2]
+         1 string text = "已满足结束条件"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "この宇宙は崩壊しました。\\n結果を表示します"
+        [1]
+         1 string text = "The universe has been destroyed.\\nResults will be displayed."
+        [2]
+         1 string text = "这个宇宙毁灭了。\\n下面显示结果"
+  [2]
+   0 Sheet sheets
+    1 string name = "RE_Gnos"
+    1 Array list (5 items)
+     0 int size = 5
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reserve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアが乗員の半数以上となり、この船を\\n支配しました"
+        [1]
+         1 string text = "More than half of the crew are now Gnosia,\\nand the ship has been taken over."
+        [2]
+         1 string text = "古诺希亚达到了乘客人数的一半，\\n支配了这艘飞船"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結果を表示します"
+        [1]
+         1 string text = "Results will be displayed."
+        [2]
+         1 string text = "下面显示结果"
+  [3]
+   0 Sheet sheets
+    1 string name = "RE_Human"
+    1 Array list (5 items)
+     0 int size = 5
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reserve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "全てのグノーシアがコールドスリープしました"
+        [1]
+         1 string text = "All Gnosia have been put into cold sleep."
+        [2]
+         1 string text = "所有的古诺希亚都已进入冷冻睡眠"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "結果を表示します"
+        [1]
+         1 string text = "Results will be displayed."
+        [2]
+         1 string text = "下面显示结果"
+  [4]
+   0 Sheet sheets
+    1 string name = "RE_HumanMake"
+    1 Array list (4 items)
+     0 int size = 4
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了イベント予約"
+        [1]
+         1 string text = "Reserve Ending"
+        [2]
+         1 string text = "结束事件预约"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンディング"
+        [1]
+         1 string text = "Ending"
+        [2]
+         1 string text = "结束"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "終了条件を満たしました"
+        [1]
+         1 string text = "Clear conditions have been fulfilled."
+        [2]
+         1 string text = "已满足结束条件"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアが乗員の半数以上となり、この船を\\n支配しました。結果を表示します"
+        [1]
+         1 string text = "More than half of the crew are now Gnosia,\\nand the ship has been taken over. Results will be displayed."
+        [2]
+         1 string text = "古诺希亚达到了乘客人数的一半，\\n支配了这艘飞船"
+  [5]
+   0 Sheet sheets
+    1 string name = "RS_Kyoryoku"
+    1 Array list (10 items)
+     0 int size = 10
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Conversation Log"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}と協力したい"
+        [1]
+         1 string text = "I want to collaborate with {0}."
+        [2]
+         1 string text = "我想和{0}合作"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "協力する"
+        [1]
+         1 string text = "Collaborate"
+        [2]
+         1 string text = "进行合作"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "これからは力を合わせよう、と{1}に応えた"
+        [1]
+         1 string text = "You told {1} that you want to collaborate."
+        [2]
+         1 string text = "回应{1}说：那我们从现在开始合作吧"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "わかった。協力しよう"
+        [1]
+         1 string text = "OK, let's work together."
+        [2]
+         1 string text = "明白了。我们合作吧"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "断る"
+        [1]
+         1 string text = "Refuse"
+        [2]
+         1 string text = "拒绝"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{1}に協力することはできない、と断った"
+        [1]
+         1 string text = "You refused, telling {1} you can't help them."
+        [2]
+         1 string text = "拒绝说：我无法和你合作"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{1}から協力を求められたが……\\n答えを保留した"
+        [1]
+         1 string text = "{1} requested help, but...\\nYou withheld your answer."
+        [2]
+         1 string text = "{1}向我寻求合作……\\n我暂且保留了回答"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "断る"
+        [1]
+         1 string text = "Refuse"
+        [2]
+         1 string text = "拒绝"
+  [6]
+   0 Sheet sheets
+    1 string name = "RS_Osou"
+    1 Array list (4 items)
+     0 int size = 4
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Conversation Log"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}を襲おう"
+        [1]
+         1 string text = "Attack {0}"
+        [2]
+         1 string text = "袭击{0}吧"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "襲った後"
+        [1]
+         1 string text = "After the Attack"
+        [2]
+         1 string text = "袭击后"
+  [7]
+   0 Sheet sheets
+    1 string name = "RS_Uso"
+    1 Array list (8 items)
+     0 int size = 8
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話登録"
+        [1]
+         1 string text = "Conversation Log"
+        [2]
+         1 string text = "对话登录"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "会話"
+        [1]
+         1 string text = "Conversation"
+        [2]
+         1 string text = "对话"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（"
+        [1]
+         1 string text = "("
+        [2]
+         1 string text = "（"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "は嘘をついている……）"
+        [1]
+         1 string text = " is lying...)"
+        [2]
+         1 string text = "在撒谎……）"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}は嘘をついている"
+        [1]
+         1 string text = "{0} is lying."
+        [2]
+         1 string text = "{0}在撒谎"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（{0}の嘘に気付いた・・・）"
+        [1]
+         1 string text = "(You saw through {0}'s lie...)"
+        [2]
+         1 string text = "（察觉到了{0}的谎言……）"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ＣＳ後"
+        [1]
+         1 string text = "After CS"
+        [2]
+         1 string text = "ＣＳ后"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "{0}が冷凍されることになった"
+        [1]
+         1 string text = "{0} has been put into cold sleep."
+        [2]
+         1 string text = "{0}已进入冷冻睡眠"

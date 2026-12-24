@@ -1,0 +1,25 @@
+[gd_resource type="Resource" script_class="NPCConfig" format=3 uid="uid://ccv0b7ppbilhu"]
+
+[ext_resource type="Script" uid="uid://g61r2766bwju" path="res://entities/npc_configs/npc_config.gd" id="1_config"]
+[ext_resource type="Script" uid="uid://8n1gns2eyost" path="res://entities/npc_configs/brain/character_brains/test_brain_character_brain.gd" id="2_character"]
+[ext_resource type="Script" uid="uid://dfspkswk4qri5" path="res://entities/npc_configs/brain/brain_infected_dead.gd" id="3_dead"]
+[ext_resource type="Script" uid="uid://crua4lwfk14bq" path="res://entities/npc_configs/brain/brain_monstr.gd" id="4_monster"]
+[ext_resource type="Script" uid="uid://ds04kb0e7uq3y" path="res://entities/npc_configs/system_config/known_assumption.gd" id="4_ws5w7"]
+
+[sub_resource type="Resource" id="Brain_character"]
+script = ExtResource("2_character")
+
+[sub_resource type="Resource" id="Brain_dead"]
+script = ExtResource("3_dead")
+
+[sub_resource type="Resource" id="Brain_monster"]
+script = ExtResource("4_monster")
+
+[resource]
+script = ExtResource("1_config")
+character_name = "Technician"
+bio_mini = "Техник связи. Тестовый скрытый заражённый."
+initial_state = 2
+brain_character = SubResource("Brain_character")
+brain_infected_dead = SubResource("Brain_dead")
+brain_monster = SubResource("Brain_monster")

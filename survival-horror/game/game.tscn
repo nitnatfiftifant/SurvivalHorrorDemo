@@ -1,0 +1,33 @@
+[gd_scene format=3 uid="uid://d3se2a02e4tkn"]
+
+[ext_resource type="Script" uid="uid://b2mq18cgsqayd" path="res://game/game.gd" id="1_l1rk1"]
+[ext_resource type="PackedScene" uid="uid://chlxk1nfax6f3" path="res://world/world.tscn" id="2_vasa2"]
+[ext_resource type="PackedScene" uid="uid://d4if2bmh06rip" path="res://entities/player_controller/player_controller.tscn" id="3_h7iqs"]
+[ext_resource type="PackedScene" path="res://entities/npc_controller/npc_controller.tscn" id="4_4fuuu"]
+[ext_resource type="Script" uid="uid://ds04kb0e7uq3y" path="res://entities/npc_configs/system_config/known_assumption.gd" id="5_dakft"]
+[ext_resource type="Script" uid="uid://g61r2766bwju" path="res://entities/npc_configs/npc_config.gd" id="6_u5opy"]
+
+[sub_resource type="Resource" id="Resource_4fuuu"]
+script = ExtResource("6_u5opy")
+metadata/_custom_type_script = "uid://g61r2766bwju"
+
+[node name="Game" type="Node" unique_id=1607946588]
+script = ExtResource("1_l1rk1")
+
+[node name="World" parent="." unique_id=282285075 instance=ExtResource("2_vasa2")]
+
+[node name="PlayerController" parent="." unique_id=1247560118 node_paths=PackedStringArray("starting_room") instance=ExtResource("3_h7iqs")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 115.82209, 0.24393189, 0.8589022)
+starting_room = NodePath("../World/Rooms/Corridor")
+
+[node name="NPC" type="Node3D" parent="." unique_id=2065478947]
+
+[node name="NPCController" parent="NPC" unique_id=1839975593 node_paths=PackedStringArray("world", "starting_room") instance=ExtResource("4_4fuuu")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 125.5, 0, 61.6)
+config = SubResource("Resource_4fuuu")
+world = NodePath("../../World")
+starting_room = NodePath("../../World/Rooms/Kitchen")
+
+[editable path="World"]
+[editable path="World/Rooms/Kitchen"]
+[editable path="World/Rooms/Corridor"]

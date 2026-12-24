@@ -1,0 +1,16 @@
+[gd_resource type="Resource" script_class="WeaponItem" load_steps=4 format=3 uid="uid://bciaav6dyp7yr"]
+
+[ext_resource type="Texture2D" uid="uid://jd5okpmtporj" path="res://Assets/Textures/Sprites/Pistol.png" id="1_cfknp"]
+[ext_resource type="Script" uid="uid://cbvj08b5in7gh" path="res://Resources/Items/WeaponItem.gd" id="1_hd6pq"]
+[ext_resource type="PackedScene" uid="uid://bmdvm4pjq8qkr" path="res://Entities/Items/Pistol/pistol.tscn" id="2_iq6x5"]
+
+[resource]
+script = ExtResource("1_hd6pq")
+damage = 15
+size_magazine = 12
+name_request_patrons = "PistolPatron"
+weapon_instance = ExtResource("2_iq6x5")
+name_item = "Pistol"
+image = ExtResource("1_cfknp")
+amount = 12
+metadata/_custom_type_script = "uid://cbvj08b5in7gh"

@@ -1,0 +1,1706 @@
+0 MonoBehaviour Base
+ 0 PPtr<GameObject> m_GameObject
+  0 int m_FileID = 0
+  0 SInt64 m_PathID = 0
+ 1 UInt8 m_Enabled = 1
+ 0 PPtr<MonoScript> m_Script
+  0 int m_FileID = 1
+  0 SInt64 m_PathID = 579
+ 1 string m_Name = "OthersText"
+ 1 Array sheets (5 items)
+  0 int size = 5
+  [0]
+   0 Sheet sheets
+    1 string name = "config"
+    1 Array list (57 items)
+     0 int size = 57
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "始点"
+        [1]
+         1 string text = "Starting Point"
+        [2]
+         1 string text = "起点"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "あるいは誠実な嘘"
+        [1]
+         1 string text = "Or, A Sincere Lie"
+        [2]
+         1 string text = "或许是善意的谎言"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジナの恋"
+        [1]
+         1 string text = "Gina In Love"
+        [2]
+         1 string text = "吉娜之恋"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "星船の巫女"
+        [1]
+         1 string text = "Starship Oracle"
+        [2]
+         1 string text = "星舟的巫女"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ラーメン宇宙"
+        [1]
+         1 string text = "Ramenspace"
+        [2]
+         1 string text = "拉面宇宙"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ステラの献身"
+        [1]
+         1 string text = "Stella's Dedication"
+        [2]
+         1 string text = "史黛拉的献身"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "狂える神々"
+        [1]
+         1 string text = "Savage Gods"
+        [2]
+         1 string text = "疯狂的诸神"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "猫登場"
+        [1]
+         1 string text = "Enter The Cat"
+        [2]
+         1 string text = "猫的登场"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアの世界"
+        [1]
+         1 string text = "World Of Gnosia"
+        [2]
+         1 string text = "古诺希亚的世界"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "沙明との約束"
+        [1]
+         1 string text = "Sha-Ming's Promise"
+        [2]
+         1 string text = "和沙明的约定"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "静止した世界の冒険"
+        [1]
+         1 string text = "Adventure In A Frozen World"
+        [2]
+         1 string text = "静止世界的冒险"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "懐かしい君に花冠を"
+        [1]
+         1 string text = "Nostalgic Flowers"
+        [2]
+         1 string text = "为亲密的你戴上花环"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "情報交換"
+        [1]
+         1 string text = "Information Exchange"
+        [2]
+         1 string text = "交换情报"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "沙明を訪ねる"
+        [1]
+         1 string text = "A Visit To Sha-Ming"
+        [2]
+         1 string text = "去见沙明"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "オトメとレムナン"
+        [1]
+         1 string text = "Otome & Remnan"
+        [2]
+         1 string text = "乙女和雷木楠"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "星に祈りを"
+        [1]
+         1 string text = "A Prayer To The Stars"
+        [2]
+         1 string text = "向星星祈愿"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカの歌声"
+        [1]
+         1 string text = "Kukrushka's Song"
+        [2]
+         1 string text = "库库西卡的歌声"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "可愛いククルシカ"
+        [1]
+         1 string text = "Lovely Kukrushka"
+        [2]
+         1 string text = "可爱的库库西卡"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "徒花"
+        [1]
+         1 string text = "Plastic Flower"
+        [2]
+         1 string text = "无果之花"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシアのいない世界"
+        [1]
+         1 string text = "A World Without Gnosia"
+        [2]
+         1 string text = "没有古诺希亚的世界"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "狭間にて"
+        [1]
+         1 string text = "In The Loop"
+        [2]
+         1 string text = "夹缝之间"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "再び狭間にて"
+        [1]
+         1 string text = "In The Loop Again"
+        [2]
+         1 string text = "重临夹缝之间"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "騙されないで"
+        [1]
+         1 string text = "Don't Be Fooled"
+        [2]
+         1 string text = "不要被骗了"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "アラコシア"
+        [1]
+         1 string text = "Allacosia"
+        [2]
+         1 string text = "阿拉霍西亚"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "シャワー室・ジナ"
+        [1]
+         1 string text = "Shower Room - Gina"
+        [2]
+         1 string text = "淋浴室·吉娜"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "騙し騙され(１)"
+        [1]
+         1 string text = "Fool And Be Fooled (1)"
+        [2]
+         1 string text = "骗与被骗(１)"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "SQの涙(１)"
+        [1]
+         1 string text = "Tears Of SQ (1)"
+        [2]
+         1 string text = "SQ的泪(１)"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "最終問題"
+        [1]
+         1 string text = "The Final Problem"
+        [2]
+         1 string text = "最终问题"
+     [28]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "しげみちの恋"
+        [1]
+         1 string text = "Shigemichi In Love"
+        [2]
+         1 string text = "重道之恋"
+     [29]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "花"
+        [1]
+         1 string text = "Flowers"
+        [2]
+         1 string text = "花"
+     [30]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "夢見る端末"
+        [1]
+         1 string text = "Terminal Of Dreams"
+        [2]
+         1 string text = "梦中的终端"
+     [31]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ゲーム談義"
+        [1]
+         1 string text = "Game Sermon"
+        [2]
+         1 string text = "游戏漫谈"
+     [32]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "悪ぃな"
+        [1]
+         1 string text = "Sorry"
+        [2]
+         1 string text = "抱歉了"
+     [33]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "逃れえぬ過去"
+        [1]
+         1 string text = "Inescapable Past"
+        [2]
+         1 string text = "无法逃离的过去"
+     [34]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "望みうる未来"
+        [1]
+         1 string text = "Hope For The Future"
+        [2]
+         1 string text = "可以期待的未来"
+     [35]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ問題"
+        [1]
+         1 string text = "The Kukrushka Problem"
+        [2]
+         1 string text = "库库西卡的问题"
+     [36]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "シャワー室・コメット"
+        [1]
+         1 string text = "Shower Room - Comet"
+        [2]
+         1 string text = "淋浴室·柯梅特"
+     [37]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "国民粘菌"
+        [1]
+         1 string text = "Citizen Slime"
+        [2]
+         1 string text = "国民黏菌"
+     [38]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "混沌"
+        [1]
+         1 string text = "Chaos"
+        [2]
+         1 string text = "混沌"
+     [39]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "異星体グノース"
+        [1]
+         1 string text = "The Alien Gnos"
+        [2]
+         1 string text = "异星体古诺斯"
+     [40]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "対決"
+        [1]
+         1 string text = "Confrontation"
+        [2]
+         1 string text = "对决"
+     [41]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "廃人ジョナス"
+        [1]
+         1 string text = "Jonas The Wreck"
+        [2]
+         1 string text = "废人乔纳斯 "
+     [42]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "必殺技"
+        [1]
+         1 string text = "Ace In The Hole"
+        [2]
+         1 string text = "必杀技"
+     [43]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "お留守番ククルシカ"
+        [1]
+         1 string text = "Kukrushka The Guard"
+        [2]
+         1 string text = "留舰者库库西卡"
+     [44]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "聖少女の復活"
+        [1]
+         1 string text = "Return Of The Saint"
+        [2]
+         1 string text = "圣少女的复活"
+     [45]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "格納庫を目指して"
+        [1]
+         1 string text = "To The Hangar"
+        [2]
+         1 string text = "前往机库"
+     [46]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "一緒に遊ぼう"
+        [1]
+         1 string text = "Let's Play"
+        [2]
+         1 string text = "一起来玩吧"
+     [47]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "セツの始まり"
+        [1]
+         1 string text = "Setsu's Origins"
+        [2]
+         1 string text = "塞思的开始"
+     [48]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "泣きそう"
+        [1]
+         1 string text = "Tears Go By"
+        [2]
+         1 string text = "想哭"
+     [49]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "シャワー室・しげみち"
+        [1]
+         1 string text = "Shower Room - Shigemichi"
+        [2]
+         1 string text = "淋浴室·重道"
+     [50]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ラキオクイズ"
+        [1]
+         1 string text = "Raqio Quiz"
+        [2]
+         1 string text = "拉琪奥猜谜"
+     [51]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "シャワー室・ラキオ"
+        [1]
+         1 string text = "Shower Room - Raqio"
+        [2]
+         1 string text = "淋浴室·拉琪奥"
+     [52]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "狩られる者たち"
+        [1]
+         1 string text = "The Hunted"
+        [2]
+         1 string text = "被狩猎的人们"
+     [53]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "野生の勘"
+        [1]
+         1 string text = "Wild Intuition"
+        [2]
+         1 string text = "野性直觉"
+     [54]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "オトメの決心"
+        [1]
+         1 string text = "Otome's Resolution"
+        [2]
+         1 string text = "乙女的决心"
+     [55]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "騙し騙され(２)"
+        [1]
+         1 string text = "Fool And Be Fooled (2)"
+        [2]
+         1 string text = "骗与被骗(２)"
+     [56]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "SQの涙(２)"
+        [1]
+         1 string text = "Tears Of SQ (2)"
+        [2]
+         1 string text = "SQ的泪(２)"
+  [1]
+   0 Sheet sheets
+    1 string name = "MessageLog"
+    1 Array list (15 items)
+     0 int size = 15
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（だ……ダメだ。これだけしかおぼえられない）"
+        [1]
+         1 string text = "(It's... no use. I can't remember anymore.)"
+        [2]
+         1 string text = "（不……不行啊。就只能回想起这么多）"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ここまでは、からっぽなので……）"
+        [1]
+         1 string text = "(Up to here, it's empty...)"
+        [2]
+         1 string text = "（在此之前的事脑海里一片空白……）"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（はっきり憶えてるのは、このくらいだ）"
+        [1]
+         1 string text = "(That's all I remember clearly.)"
+        [2]
+         1 string text = "（能清晰记得的，就只有这么些了）"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（これ以前のことは、全然記憶にない）"
+        [1]
+         1 string text = "(I don't remember anything before this.)"
+        [2]
+         1 string text = "（在此之前的事，我完全没有记忆）"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（……ここまでしか思い出せない）"
+        [1]
+         1 string text = "(That's as far as I can remember...)"
+        [2]
+         1 string text = "（……我就只能回想起这么些了）"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（記憶がぷつりと途切れている）"
+        [1]
+         1 string text = "(My memory suddenly cuts off.)"
+        [2]
+         1 string text = "（记忆戛然中断了）"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（どうやら、この辺りが記憶力の限界のようだ）"
+        [1]
+         1 string text = "(Looks like this is the extent of my memory.)"
+        [2]
+         1 string text = "（看来这就是我记忆力的极限了）"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（ここから記憶が始まっている）"
+        [1]
+         1 string text = "(My memories begin here.)"
+        [2]
+         1 string text = "（我的记忆就从此开始）"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（これ以前の情報は、やや正確性に欠けるだろう）"
+        [1]
+         1 string text = "(Anything prior to this is likely inaccurate.)"
+        [2]
+         1 string text = "（在此之前的认知，似乎欠缺了一些准确性）"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（この時点で自己の連続性が断絶しているらしい）"
+        [1]
+         1 string text = "(The continuity of myself seems to break off here.)"
+        [2]
+         1 string text = "（我记忆的连续性似乎就在这个时间点上中断了）"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "（）"
+        [1]
+         1 string text = "()"
+        [2]
+         1 string text = "（）"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "　"
+        [1]
+         1 string text = "  "
+        [2]
+         1 string text = "　"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "　　　　　"
+        [1]
+         1 string text = "          "
+        [2]
+         1 string text = "　　　　　"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "　"
+        [1]
+         1 string text = "  "
+        [2]
+         1 string text = "　"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "　"
+        [1]
+         1 string text = "  "
+        [2]
+         1 string text = "　"
+  [2]
+   0 Sheet sheets
+    1 string name = "savedata"
+    1 Array list (2 items)
+     0 int size = 2
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "周目"
+        [1]
+         1 string text = "Loop"
+        [2]
+         1 string text = "周目"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "周目"
+        [1]
+         1 string text = "Loop"
+        [2]
+         1 string text = "周目"
+  [3]
+   0 Sheet sheets
+    1 string name = "script_parser"
+    1 Array list (8 items)
+     0 int size = 8
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ＬｅＶｉ"
+        [1]
+         1 string text = "LeVi"
+        [2]
+         1 string text = "ＬｅＶｉ"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "？？？"
+        [1]
+         1 string text = "???"
+        [2]
+         1 string text = "？？？"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ"
+        [1]
+         1 string text = "Kukrushka"
+        [2]
+         1 string text = "库库西卡"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "マナン"
+        [1]
+         1 string text = "Manan"
+        [2]
+         1 string text = "玛南"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ククルシカ"
+        [1]
+         1 string text = "Kukrushka"
+        [2]
+         1 string text = "库库西卡"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "マナン"
+        [1]
+         1 string text = "Manan"
+        [2]
+         1 string text = "玛南"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "がコールドスリープしました"
+        [1]
+         1 string text = " was sent to cold sleep."
+        [2]
+         1 string text = "已进入冷冻睡眠"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "『乗員データ』が更新されました。\\n『データ参照』から確認できます"
+        [1]
+         1 string text = "\\"Crew Member Data\\" has been updated.\\nYou can view it in \\"Reference Data\\"."
+        [2]
+         1 string text = "“乘客信息”已更新。\\n可以在“参考数据”功能中进行确认"
+  [4]
+   0 Sheet sheets
+    1 string name = "setting"
+    1 Array list (85 items)
+     0 int size = 85
+     [0]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "たかし"
+        [1]
+         1 string text = "Takashi"
+        [2]
+         1 string text = "隆史"
+     [1]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシア"
+        [1]
+         1 string text = "Gnosia"
+        [2]
+         1 string text = "古诺希亚"
+     [2]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "おまかせ"
+        [1]
+         1 string text = "Random"
+        [2]
+         1 string text = "随机"
+     [3]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "エンジニア"
+        [1]
+         1 string text = "Engineer"
+        [2]
+         1 string text = "工程师"
+     [4]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ドクター"
+        [1]
+         1 string text = "Doctor"
+        [2]
+         1 string text = "医生"
+     [5]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "守護天使"
+        [1]
+         1 string text = "Guardian Angel"
+        [2]
+         1 string text = "守护天使"
+     [6]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "留守番"
+        [1]
+         1 string text = "Guard Duty"
+        [2]
+         1 string text = "留舰者"
+     [7]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "乗員"
+        [1]
+         1 string text = "Crew"
+        [2]
+         1 string text = "乘客"
+     [8]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ＡＣ主義者"
+        [1]
+         1 string text = "AC Follower"
+        [2]
+         1 string text = "ＡＣ主义者"
+     [9]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "グノーシア"
+        [1]
+         1 string text = "Gnosia"
+        [2]
+         1 string text = "古诺希亚"
+     [10]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "バグ"
+        [1]
+         1 string text = "Bug"
+        [2]
+         1 string text = "ＢＵＧ"
+     [11]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "騙ることのできる役割がない……"
+        [1]
+         1 string text = "There are no \\"fake\\" roles..."
+        [2]
+         1 string text = "没有能够撒谎的角色……"
+     [12]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "襲撃に失敗した……"
+        [1]
+         1 string text = "Attack failed..."
+        [2]
+         1 string text = "袭击失败了……"
+     [13]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "だれも襲撃されなかったらしい"
+        [1]
+         1 string text = "Nobody was attacked"
+        [2]
+         1 string text = "貌似没有人被袭击"
+     [14]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "男"
+        [1]
+         1 string text = "Male"
+        [2]
+         1 string text = "男"
+     [15]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "女"
+        [1]
+         1 string text = "Female"
+        [2]
+         1 string text = "女"
+     [16]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "汎"
+        [1]
+         1 string text = "N/A"
+        [2]
+         1 string text = "泛"
+     [17]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "赤"
+        [1]
+         1 string text = "Red"
+        [2]
+         1 string text = "红"
+     [18]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "オレンジ"
+        [1]
+         1 string text = "Orange"
+        [2]
+         1 string text = "橙"
+     [19]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "黄色"
+        [1]
+         1 string text = "Yellow"
+        [2]
+         1 string text = "黄"
+     [20]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "黄緑"
+        [1]
+         1 string text = "Light Green"
+        [2]
+         1 string text = "黄绿"
+     [21]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "緑"
+        [1]
+         1 string text = "Green"
+        [2]
+         1 string text = "绿"
+     [22]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "水色"
+        [1]
+         1 string text = "Sky Blue"
+        [2]
+         1 string text = "青"
+     [23]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "青"
+        [1]
+         1 string text = "Blue"
+        [2]
+         1 string text = "蓝"
+     [24]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "紫"
+        [1]
+         1 string text = "Purple"
+        [2]
+         1 string text = "紫"
+     [25]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ピンク"
+        [1]
+         1 string text = "Pink"
+        [2]
+         1 string text = "粉"
+     [26]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "茶色"
+        [1]
+         1 string text = "Brown"
+        [2]
+         1 string text = "棕"
+     [27]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "黒"
+        [1]
+         1 string text = "Black"
+        [2]
+         1 string text = "黑"
+     [28]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "白"
+        [1]
+         1 string text = "White"
+        [2]
+         1 string text = "白"
+     [29]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "朝"
+        [1]
+         1 string text = "Morning"
+        [2]
+         1 string text = "早晨"
+     [30]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "昼"
+        [1]
+         1 string text = "Afternoon"
+        [2]
+         1 string text = "中午"
+     [31]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "夜"
+        [1]
+         1 string text = "Night"
+        [2]
+         1 string text = "晚上"
+     [32]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "カリスマ"
+        [1]
+         1 string text = "Charisma"
+        [2]
+         1 string text = "领导力"
+     [33]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "直感"
+        [1]
+         1 string text = "Intuition"
+        [2]
+         1 string text = "直觉"
+     [34]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "かわいげ"
+        [1]
+         1 string text = "Charm"
+        [2]
+         1 string text = "亲和力"
+     [35]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ロジック"
+        [1]
+         1 string text = "Logic"
+        [2]
+         1 string text = "逻辑性"
+     [36]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "演技力"
+        [1]
+         1 string text = "Performance"
+        [2]
+         1 string text = "演技"
+     [37]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ステルス"
+        [1]
+         1 string text = "Stealth"
+        [2]
+         1 string text = "隐蔽性"
+     [38]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "名乗り出ろ"
+        [1]
+         1 string text = "Step Forward"
+        [2]
+         1 string text = "请亮明身份"
+     [39]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "絶対に人間だ"
+        [1]
+         1 string text = "Definite Human"
+        [2]
+         1 string text = "此人定是人类"
+     [40]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "絶対にＡＣだ"
+        [1]
+         1 string text = "Definite Enemy"
+        [2]
+         1 string text = "此人定是ＡＣ"
+     [41]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "絶対にバグだ"
+        [1]
+         1 string text = "Definite Bug"
+        [2]
+         1 string text = "此人定是ＢＵＧ"
+     [42]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "人間だと言え"
+        [1]
+         1 string text = "Say I'm Human"
+        [2]
+         1 string text = "发誓自己是人类"
+     [43]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "投票しろ"
+        [1]
+         1 string text = "Vote"
+        [2]
+         1 string text = "投票给此人"
+     [44]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "投票するな"
+        [1]
+         1 string text = "Don't Vote"
+        [2]
+         1 string text = "别投票给此人"
+     [45]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "雑談する"
+        [1]
+         1 string text = "Small Talk"
+        [2]
+         1 string text = "闲聊一下"
+     [46]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "全員排除しろ"
+        [1]
+         1 string text = "Freeze All"
+        [2]
+         1 string text = "排除全员"
+     [47]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "協力しよう"
+        [1]
+         1 string text = "Let's Collaborate"
+        [2]
+         1 string text = "我们合作吧"
+     [48]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "同意を求める"
+        [1]
+         1 string text = "Seek Agreement"
+        [2]
+         1 string text = "寻求同意"
+     [49]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "反論を封じる"
+        [1]
+         1 string text = "Block Argument"
+        [2]
+         1 string text = "封锁反驳"
+     [50]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "大げさに言う"
+        [1]
+         1 string text = "Exaggerate"
+        [2]
+         1 string text = "夸张发言"
+     [51]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "うやむやにする"
+        [1]
+         1 string text = "Obfuscate"
+        [2]
+         1 string text = "蒙混过关"
+     [52]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "反撃する"
+        [1]
+         1 string text = "Retaliate"
+        [2]
+         1 string text = "进行反击"
+     [53]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "哀しむ"
+        [1]
+         1 string text = "Regret"
+        [2]
+         1 string text = "装可怜"
+     [54]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "助けを求める"
+        [1]
+         1 string text = "Seek Help"
+        [2]
+         1 string text = "寻求帮助"
+     [55]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "騙されるな"
+        [1]
+         1 string text = "Don't Be Fooled"
+        [2]
+         1 string text = "别上当了"
+     [56]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "土下座する"
+        [1]
+         1 string text = "Grovel"
+        [2]
+         1 string text = "跪地求饶"
+     [57]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "メインコンソール"
+        [1]
+         1 string text = "Main Control"
+        [2]
+         1 string text = "主控制室"
+     [58]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "自室"
+        [1]
+         1 string text = "Room"
+        [2]
+         1 string text = "自己的房间"
+     [59]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "食堂"
+        [1]
+         1 string text = "Cafeteria"
+        [2]
+         1 string text = "食堂"
+     [60]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "共同寝室１"
+        [1]
+         1 string text = "Sleeping Area 2"
+        [2]
+         1 string text = "共同寝室１"
+     [61]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "コールドスリープ室"
+        [1]
+         1 string text = "Cold Sleep Chamber"
+        [2]
+         1 string text = "冷冻睡眠室"
+     [62]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "動力室"
+        [1]
+         1 string text = "Power Room"
+        [2]
+         1 string text = "动力室"
+     [63]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "医務室"
+        [1]
+         1 string text = "Sickbay"
+        [2]
+         1 string text = "医务室"
+     [64]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "展望ラウンジ"
+        [1]
+         1 string text = "Viewing Lounge"
+        [2]
+         1 string text = "展望室"
+     [65]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "合成プラント"
+        [1]
+         1 string text = "Synthesis Plant"
+        [2]
+         1 string text = "合成工厂"
+     [66]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ミーティングルーム（未使用）"
+        [1]
+         1 string text = "Meeting Room"
+        [2]
+         1 string text = "会议室（未使用）"
+     [67]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ロビー"
+        [1]
+         1 string text = "Lobby"
+        [2]
+         1 string text = "休息厅"
+     [68]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "娯楽室"
+        [1]
+         1 string text = "Rec Room"
+        [2]
+         1 string text = "娱乐室"
+     [69]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ジム"
+        [1]
+         1 string text = "Gym"
+        [2]
+         1 string text = "健身房"
+     [70]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "シャワールーム"
+        [1]
+         1 string text = "Shower Room"
+        [2]
+         1 string text = "淋浴室"
+     [71]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ＬＡＢ"
+        [1]
+         1 string text = "Lab"
+        [2]
+         1 string text = "实验室"
+     [72]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "重力管理室（未使用）"
+        [1]
+         1 string text = "Gravity Control Room"
+        [2]
+         1 string text = "重力管理室（未使用）"
+     [73]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "空調管理室（未使用）"
+        [1]
+         1 string text = "Air Conditioning Room"
+        [2]
+         1 string text = "空调管理室（未使用）"
+     [74]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "水質管理室"
+        [1]
+         1 string text = "Water Control Room"
+        [2]
+         1 string text = "水质管理室"
+     [75]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "セーフルーム（未使用）"
+        [1]
+         1 string text = "Safe Room"
+        [2]
+         1 string text = "安全屋（未使用）"
+     [76]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "ＥＶＡ準備室"
+        [1]
+         1 string text = "EVA Room"
+        [2]
+         1 string text = "ＥＶＡ准备室"
+     [77]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "格納庫"
+        [1]
+         1 string text = "Hangar"
+        [2]
+         1 string text = "仓库"
+     [78]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "個室１"
+        [1]
+         1 string text = "Private Room 1"
+        [2]
+         1 string text = "私人房间１"
+     [79]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "個室３"
+        [1]
+         1 string text = "Private Room 3"
+        [2]
+         1 string text = "私人房间３"
+     [80]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "個室５"
+        [1]
+         1 string text = "Private Room 5"
+        [2]
+         1 string text = "私人房间５"
+     [81]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "個室４"
+        [1]
+         1 string text = "Private Room 4"
+        [2]
+         1 string text = "私人房间４"
+     [82]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "共同寝室２"
+        [1]
+         1 string text = "Sleeping Area 2"
+        [2]
+         1 string text = "共同寝室２"
+     [83]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "廊下"
+        [1]
+         1 string text = "Hall"
+        [2]
+         1 string text = "走廊"
+     [84]
+      0 Param list
+       1 Array text (3 items)
+        0 int size = 3
+        [0]
+         1 string text = "廊下"
+        [1]
+         1 string text = "Hall"
+        [2]
+         1 string text = "走廊"

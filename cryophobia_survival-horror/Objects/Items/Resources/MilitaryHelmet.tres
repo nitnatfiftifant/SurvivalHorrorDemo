@@ -1,0 +1,14 @@
+[gd_resource type="Resource" load_steps=2 format=3 uid="uid://b3nyu27u8gavg"]
+
+[sub_resource type="GDScript" id="GDScript_d5p7b"]
+script/source = "extends Armor
+"
+
+[resource]
+resource_local_to_scene = true
+script = SubResource("GDScript_d5p7b")
+armor_count = 5
+weight = 4
+slot = 0
+name_item = "MilitaryHelmet"
+description_item = "Protects your valuable head well"

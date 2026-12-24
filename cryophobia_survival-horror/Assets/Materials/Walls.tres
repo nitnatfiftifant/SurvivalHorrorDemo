@@ -1,0 +1,9 @@
+[gd_resource type="StandardMaterial3D" load_steps=2 format=3 uid="uid://belssljhbe8u3"]
+
+[ext_resource type="Texture2D" uid="uid://b0vlchiy7j15x" path="res://Assets/Textures/Walls/BKCS2.png" id="1_kt7cl"]
+
+[resource]
+albedo_texture = ExtResource("1_kt7cl")
+uv1_scale = Vector3(0.2, 0.2, 0.2)
+uv1_triplanar = true
+uv1_world_triplanar = true
