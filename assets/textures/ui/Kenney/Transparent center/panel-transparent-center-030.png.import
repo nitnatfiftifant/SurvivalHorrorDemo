@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d4nw6cq66i851"
-path="res://.godot/imported/panel-transparent-center-030.png-fcbfca43dd999f47adab51bb538f2f04.ctex"
+path="res://.godot/imported/panel-transparent-center-030.png-19bb1c9a9d0ca840f9a67d24dc18b644.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/UI/Kenney/Transparent center/panel-transparent-center-030.png"
-dest_files=["res://.godot/imported/panel-transparent-center-030.png-fcbfca43dd999f47adab51bb538f2f04.ctex"]
+source_file="res://assets/textures/ui/Kenney/Transparent center/panel-transparent-center-030.png"
+dest_files=["res://.godot/imported/panel-transparent-center-030.png-19bb1c9a9d0ca840f9a67d24dc18b644.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

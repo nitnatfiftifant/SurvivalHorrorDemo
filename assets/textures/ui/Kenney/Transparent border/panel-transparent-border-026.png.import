@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bej2khnmbbn8x"
-path="res://.godot/imported/panel-transparent-border-026.png-9024ba23a399d24a94119cf04a7a61ab.ctex"
+path="res://.godot/imported/panel-transparent-border-026.png-a7aaa4d57330549bc63d2e8b2f6abb1e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/UI/Kenney/Transparent border/panel-transparent-border-026.png"
-dest_files=["res://.godot/imported/panel-transparent-border-026.png-9024ba23a399d24a94119cf04a7a61ab.ctex"]
+source_file="res://assets/textures/ui/Kenney/Transparent border/panel-transparent-border-026.png"
+dest_files=["res://.godot/imported/panel-transparent-border-026.png-a7aaa4d57330549bc63d2e8b2f6abb1e.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cln0a5x0usln0"
-path="res://.godot/imported/divider-003.png-a0c09b0ece2e656405817cac3e5176f5.ctex"
+path="res://.godot/imported/divider-003.png-223cb958f3de82e786924bb427bade5f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/UI/Kenney/Divider/divider-003.png"
-dest_files=["res://.godot/imported/divider-003.png-a0c09b0ece2e656405817cac3e5176f5.ctex"]
+source_file="res://assets/textures/ui/Kenney/Divider/divider-003.png"
+dest_files=["res://.godot/imported/divider-003.png-223cb958f3de82e786924bb427bade5f.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

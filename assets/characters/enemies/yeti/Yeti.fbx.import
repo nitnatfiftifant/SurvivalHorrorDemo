@@ -4,18 +4,21 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://dh6hu4i2u4eb7"
-path="res://.godot/imported/Yeti.fbx-32279a80fbe18785b9ff01e3f9996215.scn"
+path="res://.godot/imported/Yeti.fbx-a000fd9bba8186499459800749162478.scn"
 
 [deps]
 
-source_file="res://Assets/Models/Yeti/Yeti.fbx"
-dest_files=["res://.godot/imported/Yeti.fbx-32279a80fbe18785b9ff01e3f9996215.scn"]
+source_file="res://assets/characters/enemies/yeti/Yeti.fbx"
+dest_files=["res://.godot/imported/Yeti.fbx-a000fd9bba8186499459800749162478.scn"]
 
 [params]
 
 nodes/root_type=""
 nodes/root_name=""
 nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+mesh_library/create_categories_from_hierarchy=false
+array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
 nodes/root_scale=1.0
 nodes/import_as_skeleton_bones=false

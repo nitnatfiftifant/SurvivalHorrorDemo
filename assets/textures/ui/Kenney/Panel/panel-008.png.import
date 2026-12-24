@@ -3,20 +3,21 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://b3yglnc7qxacr"
-path="res://.godot/imported/panel-008.png-1fba606d48ebe42047bb6c27247633da.ctex"
+path="res://.godot/imported/panel-008.png-91d78e2cf1d43c01e0fa2bd5eb0bf0ff.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://Assets/Textures/UI/Kenney/Panel/panel-008.png"
-dest_files=["res://.godot/imported/panel-008.png-1fba606d48ebe42047bb6c27247633da.ctex"]
+source_file="res://assets/textures/ui/Kenney/Panel/panel-008.png"
+dest_files=["res://.godot/imported/panel-008.png-91d78e2cf1d43c01e0fa2bd5eb0bf0ff.ctex"]
 
 [params]
 
 compress/mode=0
 compress/high_quality=false
+compress/high_quality_mode=0
 compress/lossy_quality=0.7
 compress/uastc_level=0
 compress/rdo_quality_loss=0.0
@@ -25,6 +26,8 @@ compress/normal_map=0
 compress/channel_pack=0
 mipmaps/generate=false
 mipmaps/limit=-1
+mipmaps/preserve_alpha_test_coverage=false
+mipmaps/alpha_test_threshold=0.5
 roughness/mode=0
 roughness/src_normal=""
 process/channel_remap/red=0

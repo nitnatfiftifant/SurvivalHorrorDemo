@@ -3,12 +3,12 @@
 importer="font_data_dynamic"
 type="FontFile"
 uid="uid://c0c2lgx7ern5x"
-path="res://.godot/imported/Altima.ttf-2767172be6e8c444d64e24b5a1266802.fontdata"
+path="res://.godot/imported/Altima.ttf-ffc17e66f392480ca7aedc02846b570e.fontdata"
 
 [deps]
 
-source_file="res://Assets/Fonts/Altima/Altima.ttf"
-dest_files=["res://.godot/imported/Altima.ttf-2767172be6e8c444d64e24b5a1266802.fontdata"]
+source_file="res://assets/fonts/Altima/Altima.ttf"
+dest_files=["res://.godot/imported/Altima.ttf-ffc17e66f392480ca7aedc02846b570e.fontdata"]
 
 [params]
 
